@@ -1,87 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-17",
-      "stories": [
-        {
-          "title": "カリフォルニア州、OpenAIを提訴 - AIエージェントの安全対策不足を指摘",
-          "source_url": "https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf"
-        },
-        {
-          "title": "米国、AIチップの輸出規制を強化 - 中国企業によるリモートアクセスを阻止",
-          "source_url": "https://www.npr.org/2026/11/16/nx-s1-6042883/nvidia-jensen-huang-commerce-department"
-        },
-        {
-          "title": "【続報】AnthropicのClaude MythosがAMD GPUオンボーディング期間を大幅短縮",
-          "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat"
-        },
-        {
-          "title": "llama.cpp v1.0.0が初のメジャーリリース、ローカルAIエコシステムの基盤強化へ",
-          "source_url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1"
-        },
-        {
-          "title": "Google、AIエージェントが悪用する自律型ハッキングフレームワークを初観測",
-          "source_url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/"
-        },
-        {
-          "title": "【続報】AIデータセンターの電力消費、一部の州の電力使用量に匹敵",
-          "source_url": "https://www.wired.com/story/data-centers-use-more-electricity-than-michigan/"
-        },
-        {
-          "title": "【続報】NVIDIAジェンスン・フアンCEO退任と半導体業界への影響",
-          "source_url": ""
-        },
-        {
-          "title": "次世代半導体材料「酸化ガリウム」が電力ロス大幅低減でAI需要狙う",
-          "source_url": ""
-        },
-        {
-          "title": "Google、AI講座「Google AI プロフェッショナル認定証」を先着1万人に無料提供",
-          "source_url": ""
-        },
-        {
-          "title": "Jordan Belfort氏のAI音声スタートアップ「Tone」が営業AIを開発",
-          "source_url": "https://techcrunch.com/2026/11/16/jordan-belforts-new-ai-voice-startup-tone-wants-to-sell-like-the-wolf-of-wall-street/"
-        },
-        {
-          "title": "GoogleマップのAIチャットボットが旅行計画を自動作成、目的地間の推奨も",
-          "source_url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/"
-        },
-        {
-          "title": "iPhone Duoに顔認証機能が追加、既存ハードウェアで実現",
-          "source_url": "https://techcrunch.com/2026/11/16/apple-adds-face-unlock-to-the-iphone-duo-but-its-not-face-id/"
-        },
-        {
-          "title": "Teenage Engineering、ピッチコントロール付きCDプレーヤーを開発中か",
-          "source_url": "https://www.gizmodo.jp/article/2611-teenage-engineering-cd-player/"
-        },
-        {
-          "title": "Samsung、Galaxy Studioヘッドホンがリーク - タッチコントロールと2色展開",
-          "source_url": "https://9to5google.com/2026/11/16/samsungs-galaxy-studio-headphones-leak-with-touch-controls-two-colors/"
-        },
-        {
-          "title": "Apple Watch Series 12がブラックフライデーで史上最安値に",
-          "source_url": "https://www.theverge.com/gadgets/1034512/apple-watch-series-12-black-friday-deal-sale"
-        },
-        {
-          "title": "太陽光発電所での羊放牧が経済・生態系に利益をもたらす",
-          "source_url": "https://news.cornell.edu/stories/2026/10/sheep-grazing-solar-fields-offers-farmers-economic-ecological-gains"
-        },
-        {
-          "title": "Microsoft、大規模メール障害の原因は7月の修正プログラムの欠陥と発表",
-          "source_url": ""
-        },
-        {
-          "title": "日清紡、両面実装可能なシリコンマザーボードを開発 - 実装面積を最大90%削減",
-          "source_url": "https://www.eetimes.com/silicon-motherboard-enables-double-sided-integration-of-ics-and-passive-components/"
-        },
-        {
-          "title": "ウェアラブル超音波パッチが薬や手術なしでREM睡眠を促進",
-          "source_url": "https://www.sciencedaily.com/releases/2026/11/261116014842.htm"
-        }
-      ]
-    },
-    {
       "date": "2026-11-18",
       "stories": [
         {
@@ -860,6 +779,55 @@
         {
           "title": "物質・材料研究機構とWestern Digital、ネオジム添加で熱アシスト磁気記録（HAMR）の書き込み信頼性を向上",
           "source_url": "https://pc.watch.impress.co.jp/docs/news/2160555.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "stories": [
+        {
+          "title": "【続報】エヌビディアのジェンスン・フアン前CEO、米議会証言に立ち「重大な過ちを犯した」と陳謝",
+          "source_url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+        },
+        {
+          "title": "アマゾン、ソフトウェア開発・エージェント向け初のオープンウェイトモデル「Amazon Ergo」を公開",
+          "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        },
+        {
+          "title": "英中銀やAIが暴いた「18年間放置されたUEFIの深刻な脆弱性」が判明、セキュアブート突破の危険",
+          "source_url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+        },
+        {
+          "title": "【続報】Cursorが「Grok Build」にリニューアル、SpaceX傘下でブランド統合へ",
+          "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/"
+        },
+        {
+          "title": "メタ、AIウェアラブル「Muse Charm」を正式発売へ、購入にはAIエージェントへの依頼が必須",
+          "source_url": "https://www.engadget.com/2332605/metas-muse-charm-is-on-sale-now-for-dollar299-but-you-have-to-ask-your-agent-to-buy-one/"
+        },
+        {
+          "title": "初代iMacのボンダイ・ブルーを再現したSpigenのMac mini/iPhone用スケルトンケースが登場",
+          "source_url": "https://www.gizmodo.jp/article/2612-bondi-blue-spigen-case/"
+        },
+        {
+          "title": "PC冷却ファンにミニゲーム用4インチ液晶を搭載、サーマルテイクの変わり種ファン",
+          "source_url": "https://www.gizmodo.jp/article/2612-swafan-ultra-120-game-fan/"
+        },
+        {
+          "title": "日立、構造化データと生成AIを融合した新製造ナレッジ基盤「HMAX」で工数を半減",
+          "source_url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html"
+        },
+        {
+          "title": "クアルコムジャパン、日本国内にロボット開発拠点「QJRC」を開設へ",
+          "source_url": "https://k-tai.watch.impress.co.jp/docs/news/2161020.html"
+        },
+        {
+          "title": "歯に装着するだけで無発話の会話を実現する極小のAI音声センサー「Invisispeech」",
+          "source_url": "https://newatlas.com/wearables/invisispeech-tooth-sensor-silent-speech-ai/"
+        },
+        {
+          "title": "エヌビディア製GPU搭載の宇宙データセンター向けサーバ「Kyber Galaxy」が発表",
+          "source_url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"
         }
       ]
     }
