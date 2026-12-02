@@ -1,71 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-18",
-      "stories": [
-        {
-          "title": "Microsoft、MAI Code 2 と Code 2 Flash をGitHub Copilotに搭載",
-          "source_url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/"
-        },
-        {
-          "title": "Google、Spark AIエージェントを「Tasks」に名称変更し無料化",
-          "source_url": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free"
-        },
-        {
-          "title": "NVIDIA、ジェンセン・フアン退任後もオープンソースAI戦略を継続",
-          "source_url": ""
-        },
-        {
-          "title": "Google AI、検索トラフィックを40%削減",
-          "source_url": "https://revscope.co/blog/search-seo-geo-2026/"
-        },
-        {
-          "title": "OpenAI、GPT‑6.2 Astra と Sol を発表",
-          "source_url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
-        },
-        {
-          "title": "Google検索、Gemini 4 Hydrogenで大幅アップグレード",
-          "source_url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
-        },
-        {
-          "title": "Claude Codeチームが語る検証手法",
-          "source_url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/"
-        },
-        {
-          "title": "uBlock OriginにUXSS脆弱性、ワンクリックで任意JS実行が可能に",
-          "source_url": "https://gigazine.net/news/20261118-ublock-origin-uxss-vulnerability/"
-        },
-        {
-          "title": "ハーバード研究者、AIコーディングエージェントがボトルネックをコードレビューにシフトしたと指摘",
-          "source_url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/"
-        },
-        {
-          "title": "reTONE、古いAndroidスマホを高音質音楽プレーヤーに変換",
-          "source_url": "https://www.gizmodo.jp/article/2611-retone-android-music-player/"
-        },
-        {
-          "title": "NVIDIA取締役会、ジェンセン・フアン氏のCEO復帰はなしと表明",
-          "source_url": ""
-        },
-        {
-          "title": "Gemini Decisions API、マルチモーダル意思決定を高速かつ校正",
-          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
-        },
-        {
-          "title": "Stringman、オープンソースのピック＆プレイスロボットが登場",
-          "source_url": "https://gigazine.net/news/20261117-stringman-cable-robot/"
-        },
-        {
-          "title": "欧州、次世代コンピュータチップ波に備える計画を発表",
-          "source_url": ""
-        },
-        {
-          "title": "NVIDIA、第3四半期決算が予想を上回り、指針を上方修正",
-          "source_url": "https://www.wsj.com/tech/ai/nvidia-nvda-3q-2027-earnings-report-stock-6e642303"
-        }
-      ]
-    },
-    {
       "date": "2026-11-19",
       "stories": [
         {
@@ -828,6 +763,43 @@
         {
           "title": "エヌビディア製GPU搭載の宇宙データセンター向けサーバ「Kyber Galaxy」が発表",
           "source_url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "stories": [
+        {
+          "title": "【続報】OpenAI、パーソナルAIエージェント「Dots」を月額20ドルのPlusプランへ大幅拡大",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+        },
+        {
+          "title": "Amazon AWS、企業向けにアンスロピックのClaudeをオンプレミス初提供へ",
+          "source_url": ""
+        },
+        {
+          "title": "MetaのAIエージェント専用手のひらデバイス「Muse Charm」が米国で発売開始",
+          "source_url": "https://pc.watch.impress.co.jp/docs/news/2161149.html"
+        },
+        {
+          "title": "富士フイルム、白色画素を取り入れてAF性能を飛躍的に高めたミラーレス一眼「X-T6」を発表",
+          "source_url": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor"
+        },
+        {
+          "title": "スイッチボット、ハブ単体でAI音声操作に対応する「SwitchBot ハブ4」を発売",
+          "source_url": "https://gigazine.net/news/20261202-switchbot-hub4/"
+        },
+        {
+          "title": "パナソニック、ボード対FPC接続向けに水平・垂直バリエーションを備えた「CF3」コネクタを発売",
+          "source_url": ""
+        },
+        {
+          "title": "NVIDIA、宇宙データセンターのスペースX製衛星「Starmind」向け新プラットフォームを発表",
+          "source_url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites"
+        },
+        {
+          "title": "NVIDIA、医療・がん研究向けオープンモデル「CodonFM 5B」など新モデルを多数発表",
+          "source_url": ""
         }
       ]
     }

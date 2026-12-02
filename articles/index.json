@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "date": "2026-12-03",
+      "title": "AI・テクノロジーニュース 2026-12-03",
+      "article_count": 8,
+      "audio_url": "https://github.com/mina-ima/ainews/releases/download/news-2026-12-03/2026-12-03.mp3",
+      "audio_size_mb": 2.0,
+      "audio_credit": "Microsoft Edge TTS (Nanami)"
+    },
+    {
       "date": "2026-12-02",
       "title": "AI・テクノロジーニュース 2026-12-02",
       "article_count": 11,
