@@ -1,83 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-20",
-      "stories": [
-        {
-          "title": "アンスロピック（Anthropic）がナスダック上場、時価総額2兆ドルを突破",
-          "source_url": "https://www.theguardian.com/technology/2026/nov/19/anthropic-public-trading-ipo"
-        },
-        {
-          "title": "グーグル（Google）、macOS版GeminiにPC自律操作機能「Computer Use」を追加",
-          "source_url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/"
-        },
-        {
-          "title": "グーグル（Google）、Claude Fable 5.2同等性能を半額で実現する「Gemini 4 Neon」を発表",
-          "source_url": "https://www.itmedia.co.jp/aiplus/article/2611/19/2000003322/"
-        },
-        {
-          "title": "世界のAIデータセンター電力需要、2030年までに倍増し英国全土の消費量（50GW）に相当か",
-          "source_url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-center-power-demand-will-double-by-2030-thanks-to-usd4-trillion-in-spending-adding-an-entire-great-britain-to-energy-strain-93-large-ai-factories-with-projected-capacity-of-around-50-gigawatts"
-        },
-        {
-          "title": "メタ（Meta）の対話AI「Muse」、他人の個人情報露出や対話データの混同トラブルが発覚",
-          "source_url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/"
-        },
-        {
-          "title": "PHPに7件の深刻な脆弱性が発覚、リモートコード実行の危険で緊急パッチが公開",
-          "source_url": "https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html"
-        },
-        {
-          "title": "アンスロピック（Anthropic）のAI「Claude」、ブラックホール物理学の未解決問題2件を突破",
-          "source_url": "https://www.anthropic.com/research/claude-black-hole-physics"
-        },
-        {
-          "title": "アンカー（Anker）、冷却ファン内蔵で発熱を抑えるQi2 25W対応モバイルバッテリーを発売",
-          "source_url": "https://av.watch.impress.co.jp/docs/news/2157819.html"
-        },
-        {
-          "title": "LG、キャスター付きスタンドで家じゅう移動できる31.5型4Kスマートモニター「Swing AI」を発表",
-          "source_url": "https://av.watch.impress.co.jp/docs/news/2157973.html"
-        },
-        {
-          "title": "故人の写真や音声をAIが自動整理して思い出を呼び起こすスマート仏壇「コハコ」が登場",
-          "source_url": "https://kaden.watch.impress.co.jp/docs/news/2157401.html"
-        },
-        {
-          "title": "全指を包み込んで直感操作できる指装着型の関節型ゲーミングマウス「Borslon」が登場",
-          "source_url": "https://newatlas.com/computers/borslon-finger-worn-gaming-mouse/"
-        },
-        {
-          "title": "高密度GaNパワー半導体基板の熱・EMI設計課題に関する技術解析が公開",
-          "source_url": "https://www.electronicsweekly.com/news/business/thermal-and-emi-challenges-in-high-density-gan-power-converters-2026-11/"
-        },
-        {
-          "title": "NTT、ロボットの失敗を事前予測して回避する「フィジカルAI」技術を開発",
-          "source_url": "https://xtech.nikkei.com/atcl/nxt/news/24/03478/"
-        },
-        {
-          "title": "ウェイモ（Waymo）、カリフォルニア州の規制を受け全米の高速道路で自動運転タクシーの運行を停止",
-          "source_url": "https://www.theguardian.com/technology/2026/nov/18/waymo-pulls-driverless-taxis-us-freeways"
-        },
-        {
-          "title": "オーストラリアの研究チーム、ヒト肝臓を体外で世界最長の7週間生存させることに成功",
-          "source_url": "https://www.technologyreview.com/2026/11/19/1148934/a-human-liver-has-been-kept-alive-outside-the-body-for-seven-weeks-setting-a-record/"
-        },
-        {
-          "title": "オープンAI（OpenAI）、自社開発AIで独自チップ「Jalapeño」やAMD製GPUの設計を自動最適化",
-          "source_url": "https://gigazine.net/news/20261119-openai-jalapeno-amd-advancing-chip/"
-        },
-        {
-          "title": "【続報】エヌビディア（NVIDIA）取締役会、ジェンスン・フアン前CEOの復帰を否定しアーム（Arm）のルネ・ハースCEOに打診",
-          "source_url": "https://www.theguardian.com/technology/2026/nov/19/nvidia-new-ceo-search-jensen-huang-arm-rene-haas"
-        },
-        {
-          "title": "BAEシステムズ、敵に察知されず脅威を特定する受動型「ゴーストレーダー」を発表",
-          "source_url": "https://newatlas.com/military/bae-systems-ghost-passive-radar/"
-        }
-      ]
-    },
-    {
       "date": "2026-11-21",
       "stories": [
         {
@@ -804,6 +727,75 @@
         {
           "title": "製紙工程の副産物を利用した高強度かつ優れた耐水性を持つ環境配慮型の木工用接着剤が開発される",
           "source_url": "https://gigazine.net/news/20261203-papermaking-byproduct-combined-cellulose/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "stories": [
+        {
+          "title": "自律型ハッキングAIエージェントを逆に返り討ちにするハニーポット「ArtexPot」が登場",
+          "source_url": "https://github.com/NebuSec/ArtexPot"
+        },
+        {
+          "title": "アリババクラウドのツールにAIエージェントへ機密情報を差し出させるプロンプトインジェクション問題が発覚",
+          "source_url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
+        },
+        {
+          "title": "【続報】クロード・コード（Claude Code）がリモートMCPサーバーのWeb直接接続や組織管理設定に対応",
+          "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+        },
+        {
+          "title": "【続報】エヌビディア（NVIDIA）CEOフアン氏の米議会公聴会問題、過去の最高権限核機密アクセス保有報道で波紋拡大",
+          "source_url": "https://futurism.com/artificial-intelligence/jensen-huang-nuclear-security-clearance-spy"
+        },
+        {
+          "title": "AWS、マルチクラウド上の「野良AIエージェント」を全自動検出する管理ツール「AWS Continuum for agents」を発表",
+          "source_url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html"
+        },
+        {
+          "title": "アリババクラウド、超軽量・高性能なオープンモデル「Qwen4-35B-A3B」をオープンソース公開",
+          "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/"
+        },
+        {
+          "title": "【ガジェット】CMF by Nothing、牛乳パック風デザインのレトロ可愛い小型ポータブルスピーカー「Speaker S」を発表",
+          "source_url": "https://www.gizmodo.jp/article/2612-cmf-speaker-s-review/"
+        },
+        {
+          "title": "【ガジェット】PFU、HHKB 30周年を記念した33万円の超高級アルミ削り出しモデル「HHKB Professional Elite」を一般発売",
+          "source_url": "https://pc.watch.impress.co.jp/docs/news/2162103.html"
+        },
+        {
+          "title": "【ガジェット】名門パソコンブランド「コモドール（Commodore）」がレトロスタイルのガラケーと独自通信サービスで復活",
+          "source_url": "https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/"
+        },
+        {
+          "title": "継ぎ目のない1体成型3Dプリントで作られた画面なしフィットネスバンド「Lattice」が登場",
+          "source_url": ""
+        },
+        {
+          "title": "超高出力レーザーで岩盤を溶融穿孔し、どこでも地熱発電を可能にする次世代掘削技術が登場",
+          "source_url": "https://newatlas.com/energy/terrawave-laser-drilling-geothermal-rock-quaise/"
+        },
+        {
+          "title": "ステッピングモータードライバー「TMC2208」の内部回路ダイを詳細解析、電子基板の駆動精度向上の要が判明",
+          "source_url": "https://hackaday.com/2026/12/04/a-look-at-the-tmc2208-stepper-driver-die/"
+        },
+        {
+          "title": "コグネックス（Cognex）、インテルの3Dビジョン・ロボティクス部門「RealSense」の買収を完了",
+          "source_url": "https://www.engineering.com/cognex-completes-acquisition-of-realsense/"
+        },
+        {
+          "title": "キムチ由来の益生菌が体内のナノプラスチックを吸着して排出を促進させる効果を発見",
+          "source_url": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm"
+        },
+        {
+          "title": "超低軌道（VLEO）宇宙空間で大気を吸入して推進する新世代衛星エンジンの開発競争が激化",
+          "source_url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
+        },
+        {
+          "title": "淡水微細藻類を原料に高強度なパーツを出力する3Dプリント用バイオ複合材料が開発",
+          "source_url": ""
         }
       ]
     }
