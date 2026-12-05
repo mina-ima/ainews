@@ -1,83 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-21",
-      "stories": [
-        {
-          "title": "【続報】メタ（Meta）の対話AI「Muse」、専用メールアドレス作成を無料ユーザー含む全ユーザーへ拡大",
-          "source_url": "https://www.itmedia.co.jp/aiplus/article/2611/20/2000003372/"
-        },
-        {
-          "title": "アンスロピック（Anthropic）の研究者、AI「Claude」を用いて数学の超難問「リーマン予想」の証明に成功と発表",
-          "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-mathematician-claims-to-have-solved-167-year-old-math-problem-with-claude-riemann-hypothesis-proof-allegedly-discovered-but-remains-unconfirmed"
-        },
-        {
-          "title": "AIが追加学習なしで自らのパラメータを直接書き換える「再帰的自己改善」に成功",
-          "source_url": "https://gigazine.net/news/20261120-large-language-model-can-rewrite-itself/"
-        },
-        {
-          "title": "オープンAI（OpenAI）、ChatGPTの高速稼働を維持する自律改善基盤「Performance Factory」を解説",
-          "source_url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast"
-        },
-        {
-          "title": "【続報】アンスロピック（Anthropic）、巨額IPO直後にハイテク株全体の下落波に飲まれ株価急落",
-          "source_url": "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "ティーンエイジ・エンジニアリング（Teenage Engineering）、回転ディスクを見せるスケルトンポータブルCDプレーヤー「EP/BC-1」を発表",
-          "source_url": "https://www.theverge.com/tech/1038692/teenage-engineering-ep-bc-1-cd-compact-disc-player-broadcast-series-bluetooth"
-        },
-        {
-          "title": "スマートリング「エバーリング（Evering）」、万博公式キャラ「ミャクミャク」限定のタッチ決済モデルを発表",
-          "source_url": "https://www.gizmodo.jp/article/evering-myaku-myaku/"
-        },
-        {
-          "title": "サンワサプライ、カスタマーハラスメント（カスハラ）対策に最適なクリップ式小型ボディカメラを発売",
-          "source_url": "https://kaden.watch.impress.co.jp/docs/news/2157903.html"
-        },
-        {
-          "title": "エイスース（ASUS）、世界初となる720Hz超高リフレッシュレート対応の24.5型有機ELゲーミングモニターを投入",
-          "source_url": "https://pc.watch.impress.co.jp/docs/news/2158343.html"
-        },
-        {
-          "title": "シグナル（Signal）、OS統合型AIエージェントのデータ取得を防ぐためスクリーンショットを全遮断",
-          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app"
-        },
-        {
-          "title": "LLMを組み込んで被害者管理や遠隔操作を自動化する悪質アンドロイド（Android）マルウェア「Bazuka」が判明",
-          "source_url": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html"
-        },
-        {
-          "title": "Windows 11のロック画面を「ナレーター」経由で突破可能なゼロデイ脆弱性「FastUnlock」が露呈",
-          "source_url": "https://pc.watch.impress.co.jp/docs/news/2158179.html"
-        },
-        {
-          "title": "プリント基板（PCB）実装工程における潜在的エラーと収益低下要因を解明する技術解析が公開",
-          "source_url": "https://www.electronicsweekly.com/news/business/where-did-the-margin-go-the-hidden-errors-in-pcb-assembly-2026-11/"
-        },
-        {
-          "title": "ホンダ（Honda）、新型大型HEVでドメイン型電子基板アーキテクチャと車載「Dolby Atmos」を初採用",
-          "source_url": "https://xtech.nikkei.com/atcl/nxt/column/18/03284/111800014/"
-        },
-        {
-          "title": "ビーワイディー（BYD）、ダッシュボード内へ完全に格納可能な折りたたみステアリング車を発表",
-          "source_url": "https://newatlas.com/automotive/byd-fang-cheng-bao-tai-9-folding-steering-wheel/"
-        },
-        {
-          "title": "インテル（Intel）、最先端「18A」プロセスの歩留まり70％達成でマイクロソフト（Microsoft）と契約",
-          "source_url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-18a-yields-hit-70-percent-as-company-signs-microsoft-as-emib-customer-the-first-company-to-publicly-commit-to-intels-new-packaging-technology"
-        },
-        {
-          "title": "AIが新しいCPUアーキテクチャの発見・設計・検証までを全自動達成「Frostbite」登場",
-          "source_url": "https://architectlabs.com/blog/frostbite"
-        },
-        {
-          "title": "ファイソン（Phison）、NPUと64GBメモリを基板に統合した「計算ストレージSSD」を発表",
-          "source_url": "https://www.tomshardware.com/pc-components/ssds/phison-details-ssd-with-a-built-in-npu-and-64gb-of-memory-that-supports-pytorch-and-llama-cpp-running-on-the-drive-second-design-merges-fast-pslc-cache-and-qlc-capacity-behind-one-controller"
-        }
-      ]
-    },
-    {
       "date": "2026-11-22",
       "stories": [
         {
@@ -796,6 +719,87 @@
         {
           "title": "淡水微細藻類を原料に高強度なパーツを出力する3Dプリント用バイオ複合材料が開発",
           "source_url": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "stories": [
+        {
+          "title": "アンスロピック、AI「Claude」のApple Watch対応を開始、全プランで音声直接対話が可能に",
+          "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/"
+        },
+        {
+          "title": "ミストラル（Mistral AI）、車体衝突シミュレーションに特化した基盤モデル「Crashtral」を発表",
+          "source_url": "https://gigazine.net/news/20261205-crashtral-mistral-crash-dynamics/"
+        },
+        {
+          "title": "オープンAI、位相幾何学の超難問「滑らかな4次元ポアンカレ予想」をAIモデルで反例提示し反証に成功",
+          "source_url": "https://www.nature.com/articles/d41586-026-03994-0"
+        },
+        {
+          "title": "AWS、「AWS AI Factories」でオンプレミス顧客環境へClaudeやChatGPTのモデル展開を可能に",
+          "source_url": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html"
+        },
+        {
+          "title": "グーグル、「Gemini API」で会話途中に指示やツールを動的変更できる新機能を提供開始",
+          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        },
+        {
+          "title": "【続報】オープンAIとアンスロピック、未公開AIによる既存暗号の弱点発見を共同声明で公表、耐量子暗号への移行を2027年前半へ前倒し",
+          "source_url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "title": "米FBI、自律型AIフレームワークを悪用した政府・重要インフラへの標的型サイバー攻撃に警戒勧告",
+          "source_url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+        },
+        {
+          "title": "グーグル（Google）、P-256暗号鍵を用いたWeb証明書の信頼を2027年3月に停止へ",
+          "source_url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+        },
+        {
+          "title": "【続報】クロード・コード（Claude Code）v2.1.337公開、エンタープライズ管理コンソールからのHooks一括適用に対応",
+          "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
+        },
+        {
+          "title": "【続報】アップルの折りたたみ機「iPhone Duo」、交換用スクリーンの世界的な部品不足が表面化",
+          "source_url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"
+        },
+        {
+          "title": "ペブル創業者の新会社、75ドルの低価格AIスマートリング「Index 01」を発表",
+          "source_url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
+        },
+        {
+          "title": "天空、5.5型画面とバッテリーを丸ごと内蔵したポケットサイズPC「TENKU PICO 5」を国内発表",
+          "source_url": "https://pc.watch.impress.co.jp/docs/news/2162038.html"
+        },
+        {
+          "title": "CIO、厚さ約12mmで8000mAhの超スリムQi2対応モバイルバッテリー「SMARTCOBY SLIM II」を発売",
+          "source_url": "https://www.gizmodo.jp/article/310101-2612-amazon-ciosmartcobyslim-tsh/"
+        },
+        {
+          "title": "搬送中に段ボール側面に高速ダイレクト印刷する自動化包装ロボットシステムが開発",
+          "source_url": "https://www.gizmodo.jp/article/2612-sailor-robotics-box-printing/"
+        },
+        {
+          "title": "前腕部の皮膚をまるごとタッチパッド化するウェアラブル超音波アレイセンサーが登場",
+          "source_url": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/"
+        },
+        {
+          "title": "プリント基板（PCB）設計における「テストポイント配置」の重要性と自動検査の落とし穴",
+          "source_url": "https://hackaday.com/2026/12/05/dont-forget-the-test-points/"
+        },
+        {
+          "title": "ローソン、ロボットが自動で中華鍋を振って店内調理する本格ラーメンを店舗限定で発売",
+          "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/"
+        },
+        {
+          "title": "TSMC、米アリゾナ工場に1000億ドル（約15兆円）の追加投資を決定、AI向け先端チップ需要急増に対応",
+          "source_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+        },
+        {
+          "title": "エンブラエルE195-E2、民間旅客機として世界初の「完全自動離陸システム」の商業運航認可を取得",
+          "source_url": "https://newatlas.com/aircraft/embraer-auto-takeoff-system-eats-commerical-certification/"
         }
       ]
     }
