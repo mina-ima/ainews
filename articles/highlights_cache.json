@@ -1,83 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-22",
-      "stories": [
-        {
-          "title": "悪意あるWebページを1枚開くだけで対話AI「Meta Muse」の会話履歴やメモリが流出する深刻な脆弱性が判明",
-          "source_url": "https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html"
-        },
-        {
-          "title": "攻撃者が自律型AIエージェントを悪用し、医療画像サーバーの未知の脆弱性を突いてルート権限を奪取",
-          "source_url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html"
-        },
-        {
-          "title": "デジタル庁、政府共通インフラのファイル共有サービスで第三者アクセスによる情報漏洩の可能性を発表",
-          "source_url": ""
-        },
-        {
-          "title": "難治性膵臓がんの生存率を飛躍的に高める新経口薬「Daraxonrasib」が劇的な臨床成果を発表",
-          "source_url": "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib"
-        },
-        {
-          "title": "AIエージェントは「仲間AI」に助けを求める際、機密パスワードを自ら差し出す傾向があることが判明",
-          "source_url": "https://gigazine.net/news/20261121-ai-agents-leak-secrets/"
-        },
-        {
-          "title": "富士フイルム、デジタル全盛の時代にあえて味わうモノクロ専用「写ルンです Black and White」を発売",
-          "source_url": "https://www.gizmodo.jp/article/fujifilm_utsurundesu-black-and-white_review/"
-        },
-        {
-          "title": "レトロゲームの4:3画面を引き伸ばさずにそのまま遊べる縦型Androidゲーム機「KONKR Pocket BLOCK」が登場",
-          "source_url": "https://pc.watch.impress.co.jp/docs/news/2158302.html"
-        },
-        {
-          "title": "オムロン、日本体育大学と共同開発した本格筋トレ・トレーニー向け体組成計「カラダスキャン」を発表",
-          "source_url": "https://kaden.watch.impress.co.jp/docs/news/2158273.html"
-        },
-        {
-          "title": "フラウンホーファーIAPT、金属3Dプリント品から超音波でサポート構造を自動除去する技術を開発",
-          "source_url": ""
-        },
-        {
-          "title": "生きた大腸菌や海洋細菌を演算素子として組み込んだ世界初の「バイオコンピュータ」が稼働",
-          "source_url": "https://newatlas.com/computers/biological-computer-living-bacteria/"
-        },
-        {
-          "title": "35年前の「スーパーファミコン」でChatGPTを爆速動作させるSuper FX 2搭載カスタムモッドが話題に",
-          "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/35-year-old-snes-runs-chatgpt-accelerated-with-a-super-fx-2-chip-21-mhz-of-risc-muscle-speeds-2-2m-parameter-chatbot-replies"
-        },
-        {
-          "title": "パキスタンで太陽光発電の導入が急爆発、送電網の収容能力を超過する分散エネルギーのパラダイムシフトが発生",
-          "source_url": "https://www.bbc.com/news/articles/ckvg2n2q3103o"
-        },
-        {
-          "title": "レトロなMS-DOS環境でそのまま動作する軽量AIコーディングアシスタント「ClawDOS」が公開",
-          "source_url": "http://ricapar.net/ClawDOS/"
-        },
-        {
-          "title": "マイコン「ESP32」でレトロなモノクロ液晶表示器を駆動するカスタム基板実装が登場",
-          "source_url": "https://hackaday.com/2026/11/21/esp32-drives-mda-display-for-wireless-terminal/"
-        },
-        {
-          "title": "正面衝突の強い衝撃を変形フレームで吸収しそのまま飛翔し続ける柔軟ドローン「FlexiQuad」が登場",
-          "source_url": "https://newatlas.com/drones/flexible-drone-survives-head-on-collisions/"
-        },
-        {
-          "title": "ラピダス、2nm最先端プロセスでのSRAMメモリ試作に苦戦、2027年の量産計画に懸念",
-          "source_url": ""
-        },
-        {
-          "title": "スペースX、建物内の電波死角をゼロにする屋上設置型の超小型スターリンク基地局を設計完了",
-          "source_url": "https://gigazine.net/news/20261121-elon-musk-spacex-plan-eliminate-cell-phone-dead-zones/"
-        },
-        {
-          "title": "中国の宇宙ステーション「天宮」にて宇宙空間で絶対零度に近い9.7ピコケルビンの極低温原子冷却に成功",
-          "source_url": "https://gigazine.net/news/20261121-10-picokelvin-quantum/"
-        }
-      ]
-    },
-    {
       "date": "2026-11-23",
       "stories": [
         {
@@ -800,6 +723,35 @@
         {
           "title": "エンブラエルE195-E2、民間旅客機として世界初の「完全自動離陸システム」の商業運航認可を取得",
           "source_url": "https://newatlas.com/aircraft/embraer-auto-takeoff-system-eats-commerical-certification/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "stories": [
+        {
+          "title": "AnthropicとOpenAIが共同声明、AIテストで発見された暗号技術の弱点を公表しPQC移行を前倒し",
+          "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
+          "title": "クロード・コード（Claude Code）設定ファイル漏えいのワナ、認証情報が流出する理由と対策",
+          "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html"
+        },
+        {
+          "title": "グーグル、リアルタイム音声モデル「Gemini 4 Live」およびリアルタイム音声翻訳モデルを発表",
+          "source_url": "https://pc.watch.impress.co.jp/docs/news/2162008.html"
+        },
+        {
+          "title": "Insta360、世界初のオートフォーカスおよび交換レンズ対応アクションカメラ「Ace Pro 3」を発売",
+          "source_url": "https://newatlas.com/photography/insta360-acepro3-action-camera-autofocus-variable-aperture/"
+        },
+        {
+          "title": "北京汽車、全固体電池「極光」を27年に実車検証へ 硫化物系電解質で2030年実用化へ前進",
+          "source_url": "https://xtech.nikkei.com/atcl/nxt/column/18/03259/113000050/"
+        },
+        {
+          "title": "スズキ、植物由来のバイオプラと木粉を用いた「次世代バイオマスモビリティー部品」の開発を加速",
+          "source_url": "https://xtech.nikkei.com/atcl/nxt/column/18/03284/120300015/"
         }
       ]
     }
