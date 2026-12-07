@@ -1,20 +1,6 @@
 {
-  "updated_at": "2026-12-02T16:49:22.906530+09:00",
+  "updated_at": "2026-12-08T08:07:00.896316+09:00",
   "items": [
-    {
-      "title": "Meta、表情豊かなアバターと音声対話ができるAIエージェント「Muse」の新機能を発表",
-      "category": "AIプロダクト",
-      "date": "2026-11-07",
-      "source_url": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/",
-      "importance": 4
-    },
-    {
-      "title": "コレステラーゼ細菌から着想を得た水中でも強固に接着するバイオ接着剤",
-      "category": "材料・ナノテク",
-      "date": "2026-11-07",
-      "source_url": "https://www.nature.com/articles/d41586-026-03630-x",
-      "importance": 4
-    },
     {
       "title": "軽量モデルが困難時のみClaude Opusを呼び出すハイブリッド判定手法、精度維持しつつ推論コストを75％削減",
       "category": "LLM・生成AI",
