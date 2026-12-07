@@ -1,75 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-23",
-      "stories": [
-        {
-          "title": "【続報】数学の超難問「リーマン予想」のClaudeによる証明、Lean形式検証コミュニティが「正当」と公式認定",
-          "source_url": "https://www.itmedia.co.jp/news/article/2611/22/2000003388/"
-        },
-        {
-          "title": "オープンルーター（OpenRouter）、AI推論事業者3社による数ヶ月間のプロンプト盗難を特定し即時遮断",
-          "source_url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html"
-        },
-        {
-          "title": "サイエンス・コーポレーション（Science Corp.）、2mmの網膜チップ「PRIMA」で失明患者の「読む視力」を再生",
-          "source_url": "https://www.gizmodo.jp/article/science-prima-retinal-implant/"
-        },
-        {
-          "title": "山科精器、25kgの冷凍バターを品質を損なわずに自動カットする業務用マシン「BataSla」を開発",
-          "source_url": "https://www.gizmodo.jp/article/2611-yamashina-seiki-batasla/"
-        },
-        {
-          "title": "Kindleのページめくりを腕のボタンで完全ハンズフリー化する極小リモコン「Kindle Click」が登場",
-          "source_url": "https://www.androidpolice.com/kindle-click-changed-way-i-use-paperwhite-back-on-the-treadmill/"
-        },
-        {
-          "title": "インフラ遮断時でもサバイバル知識や医療データをPC内に全ローカル保存・閲覧できる「Lastbook」",
-          "source_url": "https://gigazine.net/news/20261123-lastbook-offline-knowledge/"
-        },
-        {
-          "title": "ユーグリーン（UGREEN）、発熱による充電低下を防ぐ液冷ファン内蔵の25W MagSafeモバイルバッテリーを投入",
-          "source_url": "https://9to5mac.com/2026/11/22/ugreen-25w-magsafe-liquid-cooling-battery-black-friday/"
-        },
-        {
-          "title": "アックストラ3D（Axtra3D）、可溶性金型と耐熱樹脂を組み合わせた産業用3Dプリント技術「xMOLD」を発表",
-          "source_url": "https://www.engineering.com/axtra3d-adds-xmold-and-ataru-black-for-lumia-x1/"
-        },
-        {
-          "title": "走行・停車中にEVを自動充電するルーフ装着型ソーラーラック「DartSolar」が登場",
-          "source_url": "https://newatlas.com/automotive/dartsolar-roof-mounted-solar-charging-ev/"
-        },
-        {
-          "title": "PythonアプリをRustで高速化する自律アシスト型Webサーバー「Muru」が公開",
-          "source_url": "https://simonwillison.net/2026/Nov/21/muru/"
-        },
-        {
-          "title": "プリント基板実装の生産性を向上、E-BOMとM-BOMの分断を防ぐ統合設計シームレス化の手法",
-          "source_url": "https://xtech.nikkei.com/atcl/nxt/column/18/01187/00089/"
-        },
-        {
-          "title": "マイコン「ESP32」を接続するだけで超小型USB Wi-Fiアダプター化するオープンソース基板実装が登場",
-          "source_url": "https://hackaday.com/2026/11/22/quick-wifi-adapter-through-usb/"
-        },
-        {
-          "title": "極限環境での高速駆動を実現する流体制御型「ソフトロボット」のレース用機体が開発",
-          "source_url": "https://hackaday.com/2026/11/22/soft-robot-made-for-the-races/"
-        },
-        {
-          "title": "マイクロソフト（Microsoft）、エージェント型AIワークロードに最適化した次世代Arm CPU「Azure Cobalt 200」を発表",
-          "source_url": "https://www.engineering.com/microsoft-announces-azure-cobalt-200-general-availability/"
-        },
-        {
-          "title": "水星探査機「ベピコロンボ（BepiColombo）」、8年の旅路を経て水星周回軌道へ最終到達",
-          "source_url": "https://www.nature.com/articles/d41586-026-03803-8"
-        },
-        {
-          "title": "シラ（Sila）とパナソニック、10億ドル規模のシリコンアノード電池材料供給契約を締結",
-          "source_url": "https://www.technologyreview.com/2026/11/19/1148922/sila-panasonic-battery-deal/"
-        }
-      ]
-    },
-    {
       "date": "2026-11-24",
       "stories": [
         {
@@ -752,6 +683,67 @@
         {
           "title": "スズキ、植物由来のバイオプラと木粉を用いた「次世代バイオマスモビリティー部品」の開発を加速",
           "source_url": "https://xtech.nikkei.com/atcl/nxt/column/18/03284/120300015/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "stories": [
+        {
+          "title": "オープンAIやエヌビディアなど主要各社、AIエージェントの相互連携規格で提携",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+        },
+        {
+          "title": "【続報】アマゾンのオープンAIモデル「Amazon Ergo」とClaudeのコードレビュー性能比較が判明",
+          "source_url": "https://kodus.io/en/amazon-ergo-vs-claude/"
+        },
+        {
+          "title": "脳内の微細な電気信号を高精度に撮影する「量子ダイヤモンド顕微鏡」が開発",
+          "source_url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/"
+        },
+        {
+          "title": "インテル、露光限界の9倍に達する巨大先端パッケージの生産を開始",
+          "source_url": "https://pc.watch.impress.co.jp/docs/news/2162539.html"
+        },
+        {
+          "title": "【続報】エヌビディア取締役会、フアンCEO復帰に伴う説明不十分として株主から訴訟を提起される",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs"
+        },
+        {
+          "title": "【ガジェット】テクノ、回転式ターンテーブルでレンズを切り替える新コンセプトスマホを発表",
+          "source_url": "https://newatlas.com/mobile-technology/tecno-lenses-turntable-one-sensor-full-focal-architecture/"
+        },
+        {
+          "title": "【ガジェット】脱スマホを目指す「ライト・フォン III」にオープンソースのツールライブラリが登場",
+          "source_url": "https://www.engadget.com/2338199/the-light-phone-iii-now-has-a-third-party-library-of-apps-and-tools/"
+        },
+        {
+          "title": "【ガジェット】目を見て1000通りの表情で会話する卓上AIロボット「NIA」が国内クラウドファンディング開始",
+          "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003788/"
+        },
+        {
+          "title": "ミュンヘン大学病院、安価なデスクトップ3Dプリンターをバイオプリンティング装置へ自作改造",
+          "source_url": ""
+        },
+        {
+          "title": "テスラとスペースX、企業価値評価の不一致により合併協議を正式に終了",
+          "source_url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        },
+        {
+          "title": "東洋製缶GHD、酵素を用いてポリ乳酸プラスチックを僅か2時間で原料に還元する技術を開発",
+          "source_url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12212/"
+        },
+        {
+          "title": "シグナル・パワーインテグリティを担保するプリント基板設計の標準ワークフローが提案",
+          "source_url": "https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff/"
+        },
+        {
+          "title": "MIT、ゼムクリップ並みに軽い自律飛行マイクロロボットの開発に成功",
+          "source_url": "https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot/"
+        },
+        {
+          "title": "中国、ワイヤレス脳・コンピューター・インターフェース搭載のマウス4匹を宇宙へ打上げ",
+          "source_url": "https://www.tomshardware.com/tech-industry/space/china-sends-four-mice-with-wireless-brain-computer-interfaces-into-space-ai-aided-tracking-studies-microgravitys-impact-on-sleep-and-stress-for-human-missions"
         }
       ]
     }
