@@ -1,63 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-24",
-      "stories": [
-        {
-          "title": "Google、AIモードでGoogleドライブやウォレット連携を開始 - よりパーソナルな回答を提供",
-          "source_url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/"
-        },
-        {
-          "title": "Amazon、AI最適化技術を持つDecartを買収 - トレーニウムチップ販売へ",
-          "source_url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/"
-        },
-        {
-          "title": "GLM-5.4、ループトランスフォーマーで汎用的なコーディング能力向上へ",
-          "source_url": "https://z.ai/blog/glm-5.4"
-        },
-        {
-          "title": "NariQ、Qwen3.8-27Bを10GBファイルでBF16レベルの性能で動作させる",
-          "source_url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF"
-        },
-        {
-          "title": "PerplexityとIntelligenceの関係性についての考察",
-          "source_url": "https://openai.com/index/perplexity-and-intelligence/"
-        },
-        {
-          "title": "Nothing、AI文字起こし機能を搭載した完全ワイヤレスイヤホン「Ear (note)」を発表",
-          "source_url": "https://9to5google.com/2026/11/23/nothing-ear-note-ai-recorder-teaser/"
-        },
-        {
-          "title": "Nospeaker、MacBookのトラックパッドを音声出力デバイスに変換",
-          "source_url": "https://github.com/os6/nospeaker"
-        },
-        {
-          "title": "スーダンで中世の教会跡を発見、中世最大級の教会か",
-          "source_url": "https://apnews.com/article/sudan-antiquities-nubia-cathedral-1b16f67da881ee5592de4481ee55c527"
-        },
-        {
-          "title": "Bluetooth経由でのトレーラーブレーキ乗っ取り攻撃「Brake Check」",
-          "source_url": "https://elementdigital.com.au/blog/brake-check-trailer-brakes-over-bluetooth/"
-        },
-        {
-          "title": "Kagi Mail (public beta) 公開 - 広告なし・プライバシー重視のメールサービス",
-          "source_url": "https://blog.kagi.com/kagi-mail-public-beta"
-        },
-        {
-          "title": "Elixir HLS、Elixirで記述された関数からFPGA回路を生成",
-          "source_url": "https://github.com/elixir-hls/elixir-hls"
-        },
-        {
-          "title": "Erlangでドンキー・カーを復活させるプロジェクト",
-          "source_url": "https://underjord.io/reviving-the-donkey-car-with-erlang.html"
-        },
-        {
-          "title": "MRAMの基礎：磁気メモリが組み込みフラッシュを置き換える仕組み",
-          "source_url": "https://www.allaboutcircuits.com/technical-articles/mram-basics-how-magnetic-memory-is-replacing-embedded-flash/"
-        }
-      ]
-    },
-    {
       "date": "2026-11-25",
       "stories": [
         {
@@ -744,6 +687,79 @@
         {
           "title": "中国、ワイヤレス脳・コンピューター・インターフェース搭載のマウス4匹を宇宙へ打上げ",
           "source_url": "https://www.tomshardware.com/tech-industry/space/china-sends-four-mice-with-wireless-brain-computer-interfaces-into-space-ai-aided-tracking-studies-microgravitys-impact-on-sleep-and-stress-for-human-missions"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "stories": [
+        {
+          "title": "【続報】アンスロピックの数学者、Claudeを活用して数学の難問「ABC予想」を証明したと発表",
+          "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/"
+        },
+        {
+          "title": "アンスロピック、暗号解読を目的としたClaudeの利用を全面禁止へ",
+          "source_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+        },
+        {
+          "title": "悪意ある531のWebサイトがAIコーディングエージェントを誘導し、Gitリポジトリを丸ごと窃取する攻撃が判明",
+          "source_url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+        },
+        {
+          "title": "【続報】「Claude Code」v2.1.339公開、Haiku 5.5の選択や組織切替時の誤送信保護に対応",
+          "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
+        },
+        {
+          "title": "BYD、ボタン一つでハンドルがダッシュボードに完全格納される世界初のSUV「Ti9」を発表",
+          "source_url": "https://www.gizmodo.jp/article/fangchengbao-ti9_retractable_steering_wheel/"
+        },
+        {
+          "title": "スマートバンク、日本初のAIエージェント専用買い物プリペイド「ワンバンク AIカード」を提供開始",
+          "source_url": "https://www.itmedia.co.jp/news/article/2612/08/2000003827/"
+        },
+        {
+          "title": "名門コモドールが復活、90年代デザインの超ミニマル折りたたみ携帯「Callback 8020」を投入",
+          "source_url": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/"
+        },
+        {
+          "title": "アンカー、周囲のいびきを打ち消す睡眠特化型イヤホン「Sleep Earbuds 4」の発売を前倒し発表",
+          "source_url": "https://av.watch.impress.co.jp/docs/news/2162774.html"
+        },
+        {
+          "title": "SnowX、約6,000ドルで導入できる画期的なデスクトップ金属3Dプリンターを発表",
+          "source_url": "https://3dprintingindustry.com/news/snowxs-desktop-metal-3d-printer-hits-kickstarter-in-24-hours-257767/"
+        },
+        {
+          "title": "nurb、スマホのAIチャットで指示して3Dプリント部品を自動生成する無料アプリをリリース",
+          "source_url": "https://3dprintingindustry.com/news/nurb-releases-free-iphone-and-ipad-app-for-designing-3d-printable-parts-through-ai-chat-257777/"
+        },
+        {
+          "title": "光の波が時間軸で跳ね返る、光周波数帯における「時間反射」の実験的観測に世界で初めて成功",
+          "source_url": "https://hackaday.com/2026/12/08/observation-of-time-reflection-at-optical-frequencies/"
+        },
+        {
+          "title": "2000年代のポケベル基板をESP32で魔改造、長距離LoRaメッシュ端末に再生するハックが登場",
+          "source_url": "https://est900.com/writeup"
+        },
+        {
+          "title": "アマゾン、4本脚と車輪で階段を駆け上がる配達支援ロボットの実証実験を開始",
+          "source_url": "https://www.itmedia.co.jp/news/article/2612/08/2000003844/"
+        },
+        {
+          "title": "開成、二足歩行でトコトコ歩くアヒル型フィジカルAI学習ロボット「DRADUCK」を発売",
+          "source_url": "https://www.gizmodo.jp/article/2612-draduck-physical-ai-duck-robot/"
+        },
+        {
+          "title": "インテル、第12〜14世代Coreのハイパースレッディングに深刻な不具合を公表、修正の予定はなし",
+          "source_url": "https://pc.watch.impress.co.jp/docs/news/2162908.html"
+        },
+        {
+          "title": "米司法省、エヌビディア製先端AIチップを中国へ迂回密輸した容疑で関係企業幹部を起訴",
+          "source_url": "https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges"
+        },
+        {
+          "title": "NASAの「ローマン宇宙望遠鏡」が初画像を公開、銀河中心の10ギガピクセル超パノラマを圧倒的短時間で撮影",
+          "source_url": "https://www.dpreview.com/news/nasa-nancy-grace-roman-telescope-first-images/"
         }
       ]
     }
