@@ -1,55 +1,6 @@
 {
-  "updated_at": "2026-12-08T08:07:00.896316+09:00",
+  "updated_at": "2026-12-10T08:22:33.819898+09:00",
   "items": [
-    {
-      "title": "軽量モデルが困難時のみClaude Opusを呼び出すハイブリッド判定手法、精度維持しつつ推論コストを75％削減",
-      "category": "LLM・生成AI",
-      "date": "2026-11-08",
-      "source_url": "https://hightouch.com/blog/llm-judges-identity-resolution",
-      "importance": 5
-    },
-    {
-      "title": "クロード・コード（Claude Code）の設定ファイルからパスワードやAPIキーが流出、公開GitHubに1,100件以上が露出",
-      "category": "セキュリティ",
-      "date": "2026-11-08",
-      "source_url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
-      "importance": 5
-    },
-    {
-      "title": "マイクロソフト（Microsoft）「ペイント」にリモートコード実行の脆弱性、修正はMicrosoft Store経由でのみ配信",
-      "category": "セキュリティ",
-      "date": "2026-11-08",
-      "source_url": "https://thehackernews.com/2026/11/microsoft-paint-rce-fix-now-available.html",
-      "importance": 3
-    },
-    {
-      "title": "電力と水資源の逼迫により、東南アジアにおけるAIデータセンターの建設計画に急ブレーキ",
-      "category": "エネルギー・環境技術",
-      "date": "2026-11-08",
-      "source_url": "https://www.theguardian.com/technology/2026/nov/07/datacentres-southeast-asia",
-      "importance": 4
-    },
-    {
-      "title": "ディスコード（Discord）がElectronを廃止しRust製へ刷新、メモリ消費量を70％削減し起動待ち時間をゼロに",
-      "category": "ソフトウェア・開発ツール",
-      "date": "2026-11-08",
-      "source_url": "https://www.windowslatest.com/2026/11/06/every-windows-11-app-should-kill-electron-and-discord-just-showed-why-no-starting-screen-and-70-less-ram-even-with-two-accounts-signed-in/",
-      "importance": 4
-    },
-    {
-      "title": "シリコンウェハーに空気孔を開けるだけで平坦な紫外線集光ミラーに変換、小型光学系の革新へ",
-      "category": "材料・ナノテク",
-      "date": "2026-11-08",
-      "source_url": "https://phys.org/news/2026-11-air-holes-silicon-wafers-flat.html",
-      "importance": 4
-    },
-    {
-      "title": "オープンソースAI「Ripple-65B Preview」、上位モデルを凌駕する性能を低コストで実現",
-      "category": "LLM・生成AI",
-      "date": "2026-11-09",
-      "source_url": "https://gigazine.net/news/20261108-ripple-65b-preview/",
-      "importance": 4
-    },
     {
       "title": "アンスロピック、最新フラッグシップAIモデル「Claude Fable 5.2」および「Mythos 5.2」を発表",
       "category": "LLM・生成AI",
@@ -174,6 +125,55 @@
       "category": "材料・ナノテク",
       "date": "2026-11-30",
       "source_url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+      "importance": 4
+    },
+    {
+      "title": "アンスロピック、AI「Claude」のApple Watch対応を開始、全プランで音声直接対話が可能に",
+      "category": "AIプロダクト",
+      "date": "2026-12-06",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+      "importance": 5
+    },
+    {
+      "title": "グーグル（Google）、P-256暗号鍵を用いたWeb証明書の信頼を2027年3月に停止へ",
+      "category": "セキュリティ",
+      "date": "2026-12-06",
+      "source_url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "importance": 4
+    },
+    {
+      "title": "AnthropicとOpenAIが共同声明、AIテストで発見された暗号技術の弱点を公表しPQC移行を前倒し",
+      "category": "セキュリティ",
+      "date": "2026-12-07",
+      "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "importance": 5
+    },
+    {
+      "title": "グーグル、リアルタイム音声モデル「Gemini 4 Live」およびリアルタイム音声翻訳モデルを発表",
+      "category": "LLM・生成AI",
+      "date": "2026-12-07",
+      "source_url": "https://pc.watch.impress.co.jp/docs/news/2162008.html",
+      "importance": 4
+    },
+    {
+      "title": "インテル、露光限界の9倍に達する巨大先端パッケージの生産を開始",
+      "category": "半導体・チップ",
+      "date": "2026-12-08",
+      "source_url": "https://pc.watch.impress.co.jp/docs/news/2162539.html",
+      "importance": 5
+    },
+    {
+      "title": "【ガジェット】テクノ、回転式ターンテーブルでレンズを切り替える新コンセプトスマホを発表",
+      "category": "ガジェット・民生機器",
+      "date": "2026-12-08",
+      "source_url": "https://newatlas.com/mobile-technology/tecno-lenses-turntable-one-sensor-full-focal-architecture/",
+      "importance": 3
+    },
+    {
+      "title": "中国、ワイヤレス脳・コンピューター・インターフェース搭載のマウス4匹を宇宙へ打上げ",
+      "category": "宇宙・航空",
+      "date": "2026-12-08",
+      "source_url": "https://www.tomshardware.com/tech-industry/space/china-sends-four-mice-with-wireless-brain-computer-interfaces-into-space-ai-aided-tracking-studies-microgravitys-impact-on-sleep-and-stress-for-human-missions",
       "importance": 4
     }
   ]
