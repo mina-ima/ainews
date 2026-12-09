@@ -1,43 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-25",
-      "stories": [
-        {
-          "title": "アマゾン、AIスタートアップ「Decart」の主要事業を約1兆2000億円で買収",
-          "source_url": "https://gigazine.net/news/20261124-amazon-acquire-decart/"
-        },
-        {
-          "title": "【続報】エヌビディア取締役会、ジェンスン・フアン前CEOの復帰を正式決定",
-          "source_url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html"
-        },
-        {
-          "title": "音楽ストリーミング大手の「Tidal」、2900万曲におよぶ完全AI生成楽曲を全削除へ",
-          "source_url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/"
-        },
-        {
-          "title": "アンカー、世界200カ国以上で使える最大100W出力のUSBトラベル充電器を発売",
-          "source_url": "https://kaden.watch.impress.co.jp/docs/news/2158721.html"
-        },
-        {
-          "title": "コダック、E Ink電子ペーパー画面を搭載したレトロ調キーチェーン型トラッカー「SlideTag」を発表",
-          "source_url": "https://www.dpreview.com/news/kodaks-new-slidetag-is-a-keychain-tracker-with-a-built-in-e-ink-photo-display/"
-        },
-        {
-          "title": "パナソニック、完全にローカルで動作するレッツノート向け議事録AIアプリを無償提供開始",
-          "source_url": "https://pc.watch.impress.co.jp/docs/news/2158799.html"
-        },
-        {
-          "title": "アマゾンの配達ドローンが住宅の通信ケーブル等に衝突、FAAが調査開始",
-          "source_url": "https://www.cnbc.com/2026/11/23/amazon-drone-crash-michigan-faa-investigation.html"
-        },
-        {
-          "title": "AI時代のネットワーク負荷増大に警鐘、企業インフラの近代化が急務に",
-          "source_url": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
-        }
-      ]
-    },
-    {
       "date": "2026-11-26",
       "stories": [
         {
@@ -760,6 +723,79 @@
         {
           "title": "NASAの「ローマン宇宙望遠鏡」が初画像を公開、銀河中心の10ギガピクセル超パノラマを圧倒的短時間で撮影",
           "source_url": "https://www.dpreview.com/news/nasa-nancy-grace-roman-telescope-first-images/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "stories": [
+        {
+          "title": "【続報】Claude Fable 5.2が天体データを再解析、5時間未満で未発見の準惑星候補を特定",
+          "source_url": "https://pc.watch.impress.co.jp/docs/news/2163289.html"
+        },
+        {
+          "title": "AIの「重み」を直接学習・処理する新概念の基盤モデル「Theta」がオープンソース公開",
+          "source_url": "https://weightspacelabs.ai/theta/"
+        },
+        {
+          "title": "【続報】アップルの折りたたみ機「iPhone Duo」、供給不足が解消し直営店での当日受渡に対応",
+          "source_url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/"
+        },
+        {
+          "title": "【ガジェット】サンワサプライ、PC不要でVHSをデジタル保存できる5型モニター搭載ビデオキャプチャーを発売",
+          "source_url": "https://av.watch.impress.co.jp/docs/news/2163229.html"
+        },
+        {
+          "title": "【ガジェット】フェンダー、最大100時間再生・ロスレス対応の初ワイヤレスヘッドホン「MIX」を発表",
+          "source_url": "https://av.watch.impress.co.jp/docs/news/2163176.html"
+        },
+        {
+          "title": "【ガジェット】Insta360、スマホの背面メインカメラで自撮りができるマグネット外付けモニターキットを発売",
+          "source_url": "https://av.watch.impress.co.jp/docs/news/2163144.html"
+        },
+        {
+          "title": "【ガジェット】Oukitel、天面に太陽光パネルとマグネット着脱カメラを備えた全天候型ノートPC「RG14-P」を発表",
+          "source_url": "https://newatlas.com/laptops/oukitel-rg14p-solar-rugged-laptop/"
+        },
+        {
+          "title": "【続報】クロード・コード（Claude Code）v2.1.340/341公開、組織単位での思考レベル固定機能を追加",
+          "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
+        },
+        {
+          "title": "ナイアンティック、実写動画から高精度3D空間を再現するフィジカルAIモデル「Vega」を発表",
+          "source_url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+        },
+        {
+          "title": "マイクロソフト、先端AI開発の暴走リスクを警告し政府による「リリース停止権限」を要請",
+          "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute"
+        },
+        {
+          "title": "グーグル、要素単位の個別編集や背景透過に対応した最新画像生成AI「Nano Banana 3」を発表",
+          "source_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        },
+        {
+          "title": "【続報】スノウエックスの卓上金属3Dプリンター、クラウドファンディングで24時間で700万ドル突破",
+          "source_url": "https://3dprintingindustry.com/news/snowxs-snowpod-crosses-7m-on-kickstarter-in-24-hours-bringing-metal-3d-printing-to-the-desktop-290140/"
+        },
+        {
+          "title": "マツダとオープンAI、車体衝突シミュレーションと空力設計の最適化に「Astra」を活用",
+          "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+        },
+        {
+          "title": "コダック、500年耐える「マイクロフィルム」を復刻、AIサイバー攻撃対策として需要再燃",
+          "source_url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
+        },
+        {
+          "title": "EDN、高周波通信モデム基板のグラウンド・リターンパスと熱拡散構造の分解解析を公開",
+          "source_url": "https://www.edn.com/inspecting-a-docsis-3-1-cable-modems-internals-part-2-and-version-1/"
+        },
+        {
+          "title": "老化セルを除去する新薬「ABT-263」、高齢マウスの皮膚再生と傷修復速度を飛躍的に改善",
+          "source_url": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm"
+        },
+        {
+          "title": "富士通、データセンター向け国産Arm CPU「MONAKA」の性能を「断トツNo.1」とアピール",
+          "source_url": "https://www.itmedia.co.jp/business/articles/2612/09/news064.html"
         }
       ]
     }
