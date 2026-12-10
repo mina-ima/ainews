@@ -1,51 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-26",
-      "stories": [
-        {
-          "title": "オープンAI、最新の「GPT-6」モデル群が持つ生来のタンパク質デザイン能力を発表",
-          "source_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
-        },
-        {
-          "title": "アマゾン、AIエージェントによる脆弱性悪用を報告。自律型ハッキングツール「Cairn」が未知のゼロデイを自動検出",
-          "source_url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
-        },
-        {
-          "title": "【続報】NVIDIA取締役会、ジェンスン・フアン氏のCEO復帰を正式決定",
-          "source_url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html"
-        },
-        {
-          "title": "アメリカ連邦通信委員会（FCC）、スペースXによる最大100万基の宇宙データセンター用衛星の配備を承認",
-          "source_url": ""
-        },
-        {
-          "title": "音楽配信サービスTIDAL、直近の配信楽曲の4割超が完全AI生成だったため受付停止と全削除へ",
-          "source_url": "https://www.itmedia.co.jp/news/article/2611/25/2000003433/"
-        },
-        {
-          "title": "Anthropic、AIエージェントの安全性を測るサンドボックス脱出評価手法「Siren」を発表",
-          "source_url": "https://www.itmedia.co.jp/news/article/2611/25/2000003430/"
-        },
-        {
-          "title": "米ニューヨーク州、子どもを標的にしたインターネット対話型のAIおもちゃを5年間禁止へ",
-          "source_url": "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys"
-        },
-        {
-          "title": "ナッシング（Nothing）、通話や会話の録音・文字起こし・要約ができるAI搭載完全ワイヤレスイヤホン「Ear (note)」を発表",
-          "source_url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal"
-        },
-        {
-          "title": "エイスース、インテル製チップ搭載で価格を抑えたポータブルゲーミングPC「Predator Atlas 8」を発表",
-          "source_url": "https://www.engadget.com/2326961/acer-predator-atlas-8-review/"
-        },
-        {
-          "title": "MacBookのトラックパッドの振動モーターをスピーカー化するオープンソース「NO SPEAKER」が登場",
-          "source_url": "https://gigazine.net/news/20261125-no-speaker-macbook-trackpad/"
-        }
-      ]
-    },
-    {
       "date": "2026-11-27",
       "stories": [
         {
@@ -796,6 +751,83 @@
         {
           "title": "富士通、データセンター向け国産Arm CPU「MONAKA」の性能を「断トツNo.1」とアピール",
           "source_url": "https://www.itmedia.co.jp/business/articles/2612/09/news064.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "stories": [
+        {
+          "title": "シーメンス、製造業向け設計基盤「Designcenter」を更新しMCP対応のAIエージェントを統合",
+          "source_url": "https://www.engineering.com/siemens-updates-designcenter-with-industrial-ai-tools/"
+        },
+        {
+          "title": "村田製作所、AIサーバー向け超小型積層セラミックコンデンサ（MLCC）の需要急増で高収益を達成",
+          "source_url": "https://asia.nikkei.com/business/technology/artificial-intelligence/murata-turns-tiny-capacitors-into-big-profits-for-latest-bet-on-ai"
+        },
+        {
+          "title": "メタ、5種の計測機器に対応したオープンな汎用脳波AI基盤「Universal Brain Model」を公開",
+          "source_url": "https://github.com/facebookresearch/universal-brain"
+        },
+        {
+          "title": "【続報】エヌビディア、台湾顧客向け出荷を巡り輸出規制違反の罰金リスクを警告、フアンCEOの年俸は1ドルに",
+          "source_url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material"
+        },
+        {
+          "title": "インフィニオン、次世代パワー半導体「GaN」を搭載した車載充電器を試作",
+          "source_url": "https://xtech.nikkei.com/atcl/nxt/column/18/03259/120900055/"
+        },
+        {
+          "title": "米議会、オープンウェイトAIの重み公開禁止やKYC義務化を盛り込んだ2つの新法案を提出",
+          "source_url": "https://twitter.com/superalesha/status/2130956967006908910"
+        },
+        {
+          "title": "中国AI開発のディープシーク、上海市場でのIPOに向けて企業価値2500億ドルを目指すとの報道",
+          "source_url": "https://maccus.fr/en/deepseek-ipo-250-billion/"
+        },
+        {
+          "title": "グーグル、アプリ内蔵型の超高精度音声認識モデル「Gemini Transcribe 1」を発表",
+          "source_url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+        },
+        {
+          "title": "【ガジェット】Nothing、充電ケース自体に会議録音とAI文字起こし機能を備えた完全ワイヤレス「Ear (note)」を発表",
+          "source_url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
+        },
+        {
+          "title": "【ガジェット】Googleとサムスン、Geminiを標準搭載したスマートグラス「Intelligent Eyewear」を米国で発売",
+          "source_url": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/"
+        },
+        {
+          "title": "【ガジェット】Keychron、スペースキーにトラックボールを埋め込んだ変わり種メカニカルキーボードを発表",
+          "source_url": "https://www.gizmodo.jp/article/keychron-c3-pro-trackball-impression/"
+        },
+        {
+          "title": "【続報】富士フイルム、白色画素AFセンサー搭載の新型ミラーレス「X-T6」の発売日を12月23日に決定",
+          "source_url": "https://www.gizmodo.jp/article/2612-fujifilm-x-t6-release-date/"
+        },
+        {
+          "title": "ジョンズ・ホプキンス大学、厚さ27ミクロンの超極薄壁を出力できる3Dプリント新工法を開発",
+          "source_url": "https://3dprintingindustry.com/news/johns-hopkins-develops-3d-printing-method-for-27-micron-walls-290187/"
+        },
+        {
+          "title": "日本の鉄道各社、夜間だけで施工可能な世界初の3Dプリント耐震プラットフォームを開発",
+          "source_url": "https://www.tomshardware.com/3d-printing/japanese-rail-company-reveals-3d-printed-earthquake-resistant-railway-platform-modular-design-can-be-built-overnight-made-up-of-just-two-parts"
+        },
+        {
+          "title": "ヒョンデ、水素電気自動車で1,467kmを無充填走破し世界記録を樹立",
+          "source_url": "https://electrek.co/2026/12/09/hyundais-hydrogen-ev-drove-912-miles-straight-beating-toyotas-world-record/"
+        },
+        {
+          "title": "月間2.3億DLのPython定番ライブラリ「orjson」に未修正の任意コード実行脆弱性が発覚",
+          "source_url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
+        },
+        {
+          "title": "米国の17州以上で失業保険申請システムが一斉ダウン、大規模サイバー攻撃の疑い",
+          "source_url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/"
+        },
+        {
+          "title": "電気通信大学、モーターや電池なしで「カイワレダイコンの成長力」だけで動くロボットを開発",
+          "source_url": "https://www.itmedia.co.jp/news/article/2612/10/2000003908/"
         }
       ]
     }
