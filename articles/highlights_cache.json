@@ -1,47 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-27",
-      "stories": [
-        {
-          "title": "【続報】エヌビディア取締役会、ジェンスン・フアン前CEOの復帰を正式決定、一方でS&Pは格下げを検討",
-          "source_url": ""
-        },
-        {
-          "title": "キオクシアとエヌビディア、SSDでGPUメモリをペタバイト級に拡張するAI向け実証を開始",
-          "source_url": "https://pc.watch.impress.co.jp/docs/news/2159567.html"
-        },
-        {
-          "title": "FCC、スペースXによる最大100万基の宇宙データセンター用衛星「Starmind」の配備を承認",
-          "source_url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers"
-        },
-        {
-          "title": "米ニューヨーク・タイムズ紙、写真家に対し「ユーザーにも不透明なAI機能」が含まれる最新Photoshopへのアップデートを禁止",
-          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features"
-        },
-        {
-          "title": "OpenAI、新モデル「GPT-6.2 Astra」等の使用量計算の誤りを修正、ヘビーユーザーは上限到達が40%早く",
-          "source_url": "https://twitter.com/thsottiaux/status/2125784147889393806"
-        },
-        {
-          "title": "海外音楽配信サービス「TIDAL」、完全AI生成楽曲の蔓延を受けて約2700万曲を全削除へ",
-          "source_url": "https://internet.watch.impress.co.jp/docs/yajiuma/2159409.html"
-        },
-        {
-          "title": "エイサー、インテル製チップ搭載で価格を抑えたポータブルゲーミングPC「Predator Atlas 8」を発表",
-          "source_url": ""
-        },
-        {
-          "title": "香港科技大学、力が加わるほど硬化する新奇なチタン合金の3Dプリントに成功",
-          "source_url": "https://3dprinting.com/news/hkust-researchers-3d-print-a-titanium-alloy-that-keeps-hardening-under-strain/"
-        },
-        {
-          "title": "MCPに新機能「Skills over MCP」登場、AIエージェントへのツール接続と操作スキルの共有を標準化",
-          "source_url": "https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html"
-        }
-      ]
-    },
-    {
       "date": "2026-11-28",
       "stories": [
         {
@@ -828,6 +787,31 @@
         {
           "title": "電気通信大学、モーターや電池なしで「カイワレダイコンの成長力」だけで動くロボットを開発",
           "source_url": "https://www.itmedia.co.jp/news/article/2612/10/2000003908/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "stories": [
+        {
+          "title": "オープンAI、マルチモーダル対応のフラッグシップモデル「GPT-6.3 Astra」を発表",
+          "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "title": "富士通、AIのVRAM不足を解消するコンテキスト管理技術「ARC」を公開",
+          "source_url": "https://pc.watch.impress.co.jp/docs/news/2163913.html"
+        },
+        {
+          "title": "【続報】エヌビディア、AIチップ密輸対策として販売から「リースモデル」へ移行",
+          "source_url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/"
+        },
+        {
+          "title": "【続報】インテルとAMD、AI最適化ソフトウェアの共通化で電撃提携",
+          "source_url": "https://gizmodo.com/intel-and-amds-next-gen-chips-are-set-to-fight-over-a-pc-wasteland-2000851825"
+        },
+        {
+          "title": "【ガジェット】小型楽器「KANTAN Sampler」がギズマートで販売開始",
+          "source_url": ""
         }
       ]
     }
