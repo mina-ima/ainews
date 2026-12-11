@@ -1,34 +1,6 @@
 {
-  "updated_at": "2026-12-10T08:22:33.819898+09:00",
+  "updated_at": "2026-12-11T09:08:42.816993+09:00",
   "items": [
-    {
-      "title": "アンスロピック、最新フラッグシップAIモデル「Claude Fable 5.2」および「Mythos 5.2」を発表",
-      "category": "LLM・生成AI",
-      "date": "2026-11-10",
-      "source_url": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/",
-      "importance": 5
-    },
-    {
-      "title": "【深堀り】RustとWebGPUで構築されたオープンソースの軽量3Dモデラー「KetchUp」が登場",
-      "category": "3Dプリンティング・製造",
-      "date": "2026-11-10",
-      "source_url": "https://ketchup3d.github.io/app/",
-      "importance": 5
-    },
-    {
-      "title": "Apple Watchのバンドに合体する極小AIボイスレコーダー「Memoket Gem」が登場",
-      "category": "ガジェット・民生機器",
-      "date": "2026-11-10",
-      "source_url": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2154974.html",
-      "importance": 3
-    },
-    {
-      "title": "A4用紙1枚に2TBを記録できる肉眼不可視のナノQRコード技術が開発",
-      "category": "その他先端技術",
-      "date": "2026-11-10",
-      "source_url": "https://www.gizmodo.jp/article/2611-invisible-qr-code-2tb-a4-paper/",
-      "importance": 4
-    },
     {
       "title": "グーグル、Kubernetes上でAIエージェントの集約率を10倍に高める「Agent Substrate」をオープンソース化",
       "category": "LLM・生成AI",
