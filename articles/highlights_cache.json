@@ -1,35 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-28",
-      "stories": [
-        {
-          "title": "スイス政府、重要インフラへの攻撃でAI駆動型サイバー攻撃を確認（4件中3件）",
-          "source_url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html"
-        },
-        {
-          "title": "【続報】エヌビディア、米国の対中規制強化を受けてマレーシアなど東南アジアへのAIサーバー出荷を一時停止",
-          "source_url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
-        },
-        {
-          "title": "京セラ、AI・データセンター需要を狙い5年間で9000億円の設備投資を計画",
-          "source_url": "https://www.itmedia.co.jp/news/article/2611/27/2000003521/"
-        },
-        {
-          "title": "ソフトバンク、聴覚障害社員向けにスマホ内で完結するスマートグラス文字起こしシステムを独自開発",
-          "source_url": "https://www.itmedia.co.jp/news/article/2611/27/2000003516/"
-        },
-        {
-          "title": "Google、AIエージェントによるWorkspace連携でMCPサーバーの利用を義務化",
-          "source_url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
-        },
-        {
-          "title": "住友ゴム、韓国CARIMAと協業し国内法人向け3Dプリンター事業に参入",
-          "source_url": "https://xtech.nikkei.com/atcl/nxt/news/24/03484/"
-        }
-      ]
-    },
-    {
       "date": "2026-11-29",
       "stories": [
         {
@@ -812,6 +783,91 @@
         {
           "title": "【ガジェット】小型楽器「KANTAN Sampler」がギズマートで販売開始",
           "source_url": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "stories": [
+        {
+          "title": "【続報】セールスフォースとオープンAIが電撃提携、「ChatGPTforce」発表―AI Dotsとの会話で商談を自動処理",
+          "source_url": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html"
+        },
+        {
+          "title": "【続報】グーグル、「Gemini Live」のUIを刷新し音声会話中のリアルタイムテキスト入出力に対応",
+          "source_url": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/"
+        },
+        {
+          "title": "脆弱性NemesIISを突く攻撃者がAIフレームワーク「ARTEX」で秘密鍵を自律探索、実被害を確認",
+          "source_url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+        },
+        {
+          "title": "暗号資産ハードウェアウォレット「Ledger」に脆弱性、Taprootアドレス使用者に秘密鍵漏えいリスク",
+          "source_url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+        },
+        {
+          "title": "【続報】クロード・コード（Claude Code）v2.1.345/346公開、失敗した自動ワークフローの途中再開に対応",
+          "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
+        },
+        {
+          "title": "オープン半導体「RISC-V」命令セット、国際標準規格「ISO/IEC 26791」として正式承認",
+          "source_url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/"
+        },
+        {
+          "title": "対数演算を活用してAI推論の計算効率と速度を飛躍させる「テンサーダイン」のチップアプローチ",
+          "source_url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more"
+        },
+        {
+          "title": "【ガジェット】Plaud One：スマホ不要でeSIM単体通信、通話・対面会議を自動要約するスマートイヤホン",
+          "source_url": "https://www.gizmodo.jp/article/2612-plaud-one-ai-earphones-review/"
+        },
+        {
+          "title": "【ガジェット】Skylight Buddy：子どもの歯磨きや日課をゲーム化して自立を促す卓上スマートデバイス",
+          "source_url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/"
+        },
+        {
+          "title": "【ガジェット】パナソニック、宇宙船を思わせる近未来流線型デザインの革新的電子レンジ「Zensory」を発表",
+          "source_url": "https://www.androidpolice.com/panasonic-new-microwave-im-obsessed/"
+        },
+        {
+          "title": "【ガジェット】Anker、世界各国の主要3形状プラグ＆リアルタイム出力ディスプレイ内蔵の100W充電器を発売",
+          "source_url": "https://gigazine.net/news/20261212-anker-nano-universal-charger/"
+        },
+        {
+          "title": "海中の現地砂と海水でそのまま施工できる「水中コンクリート3Dプリンティング技術」が登場",
+          "source_url": "https://3dprintingindustry.com/news/underwater-3d-printing-of-concrete-using-local-sand-clay-and-seawater-290171/"
+        },
+        {
+          "title": "金属3DプリンティングのリアルタイムAI欠陥検査を手がけるネクサス・アディティブが460万ドル調達",
+          "source_url": "https://3dprintingindustry.com/news/nexus-additive-raises-4-6m-for-ai-defect-detection-in-metal-3d-printing-290284/"
+        },
+        {
+          "title": "電気を使わず「波の物理干渉」で計算する新概念のメカニカルコンピュータが開発",
+          "source_url": "https://newatlas.com/technology/mechanical-computer-uses-waves-to-perceive/"
+        },
+        {
+          "title": "エレクトロインクス、航空宇宙向けセラミックス基板や半導体実装に使えるスプレー塗布型金導電性インクを発表",
+          "source_url": "https://3dprintingindustry.com/news/electroninks-launches-spray-coatable-gold-ink-for-aerospace-ceramics-290239/"
+        },
+        {
+          "title": "高圧送電線に直接着陸し、電磁界から非接触で自動充電する送電線巡視ドローン技術が開発",
+          "source_url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/"
+        },
+        {
+          "title": "クモの巣の構造を模倣したロボット指先用触覚センサー、検知精度が22%向上",
+          "source_url": "https://newatlas.com/electronics/spiderweb-shapes-better-sensors/"
+        },
+        {
+          "title": "ビタミンB2化合物と腫瘍内細菌がタッグ、がんに対する休眠免疫経路を目覚めさせる新機構を発見",
+          "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235649.htm"
+        },
+        {
+          "title": "【続報】NASAローマン宇宙望遠鏡、銀河衝突の激しい余波と巨大ブラックホールの活動を詳細観測",
+          "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
+        },
+        {
+          "title": "導波管共振器を用いた量子メモリの実証に成功、光量子ネットワーク構築へ前進",
+          "source_url": "https://hackaday.com/2026/12/12/demonstrating-quantum-memory-based-on-a-waveguide-cavity/"
         }
       ]
     }
