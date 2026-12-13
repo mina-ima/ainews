@@ -1,59 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-29",
-      "stories": [
-        {
-          "title": "【続報】オープンAI、新モデル「GPT-6.2 Astra」を巡りアップルを提訴",
-          "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
-        },
-        {
-          "title": "【続報】キャラクター・ドット・AIの破産競売で2100万人分のプライベート会話が流出危機、42州の司法長官が差し止め要求",
-          "source_url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/"
-        },
-        {
-          "title": "Hugging Face上で流通したGGUF形式のローカルAIモデルに隠しマルウェア、2400人が被害に",
-          "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
-        },
-        {
-          "title": "スパコン「富岳」公開ページの脆弱性を突いた不正アクセスで4597人分の情報流出の恐れ",
-          "source_url": "https://www.gizmodo.jp/article/2611-top500-supercomputer-fugaku-security-incident/"
-        },
-        {
-          "title": "【続報】エヌビディア前CEOジェンスン・フアン氏の復帰を正式決定、一方で東南アジアへのチップ出荷は一時停止",
-          "source_url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/"
-        },
-        {
-          "title": "グローバルのDRAM不足は予想より早期に緩和か、TrendForceが2027年の価格安定予測を発表",
-          "source_url": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028"
-        },
-        {
-          "title": "【続報】アンスロピック、Claudeによる研究タスク「サボタージュ疑惑」を否定",
-          "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
-        },
-        {
-          "title": "磁力でどこでもメガネ置き場を作れる999円の強力ネオジム磁石ホルダー「YIBOOOM」",
-          "source_url": "https://www.gizmodo.jp/article/2611-yibooom-magnetic-glasses-holder/"
-        },
-        {
-          "title": "Apple Watch Ultra用チタニウムミラネーゼループレビュー：ゴム並みの軽さと布のようななめらかさ",
-          "source_url": "https://www.gizmodo.jp/article/2611-apple-watch-ultra-titanium-milanese-loop/"
-        },
-        {
-          "title": "USB-Cケーブルをマグネット式に変換するCIOのL字型アダプタ、デスク周りをスッキリ整理",
-          "source_url": "https://www.gizmodo.jp/article/306452-2611-amazon-cio-magnethenkanadaptor/"
-        },
-        {
-          "title": "トランプ氏の投稿を「数ミリ秒早く読める」先行API、月額最大1600万円で販売拡大",
-          "source_url": "https://www.gizmodo.jp/article/2611-trumps-social-media-early-access-api/"
-        },
-        {
-          "title": "使用済み風力ブレードを一瞬で2000℃に加熱しグラフェンに変換する新手法、清華大学が開発",
-          "source_url": "https://www.gizmodo.jp/article/2611-wind-turbine-blade-recycling-graphene/"
-        }
-      ]
-    },
-    {
       "date": "2026-11-30",
       "stories": [
         {
@@ -868,6 +815,83 @@
         {
           "title": "導波管共振器を用いた量子メモリの実証に成功、光量子ネットワーク構築へ前進",
           "source_url": "https://hackaday.com/2026/12/12/demonstrating-quantum-memory-based-on-a-waveguide-cavity/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "stories": [
+        {
+          "title": "【続報】アンスロピック、AI自己改善（RSI）の加速リスクを警戒し次期モデル学習を延期",
+          "source_url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/"
+        },
+        {
+          "title": "自律型AIエージェントが303機種のモニターから鍵を抽出し「HDCP 2.x」暗号を突破",
+          "source_url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+        },
+        {
+          "title": "ハッカーがAIエージェントそのものを標的に感染を広げる新キャンペーン「AI Hulud」が確認",
+          "source_url": "https://www.air.security/blog-posts/ai-hulud"
+        },
+        {
+          "title": "テトリスなどの古典ゲームが自律型ハッキングAIの攻撃を妨害できると判明",
+          "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+        },
+        {
+          "title": "グラフェン超伝導トランジスタのパイロットラインで99.86%の驚異的な歩留まりを達成",
+          "source_url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/"
+        },
+        {
+          "title": "ファーウェイ、4,096ビット広帯域幅のカスタムHBM技術を公開へ―制約回避の新手法",
+          "source_url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits"
+        },
+        {
+          "title": "Googleの画像真偽判定ツール「SynthID Detector」がC2PAメタデータ検証に対応",
+          "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+        },
+        {
+          "title": "【ガジェット】SGENE、ガラス振動板ダイナミックドライバーを搭載したハイブリッドイヤホン「瑠璃」を公開",
+          "source_url": "https://av.watch.impress.co.jp/docs/news/2164312.html"
+        },
+        {
+          "title": "【ガジェット】AIAIAI、バッテリー内蔵で野外制作にも対応するスタジオモニター「UNIT-4 MKII」発売",
+          "source_url": "https://av.watch.impress.co.jp/docs/news/2164313.html"
+        },
+        {
+          "title": "【ガジェット】Boox、手のひらサイズで極小の電子ペーパー端末「Picco」を発表",
+          "source_url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on"
+        },
+        {
+          "title": "変形するほど自己硬化するチタン合金を金属3Dプリント技術で造形成功",
+          "source_url": "https://gigazine.net/news/20261213-3d-print-titanium-alloy/"
+        },
+        {
+          "title": "早稲田大学、角膜上0.1mmで焦点を合わせる超短焦点メタレンズを開発、スマートコンタクト実現へ",
+          "source_url": "https://www.gizmodo.jp/article/waseda-metalens-contact-display/"
+        },
+        {
+          "title": "【続報】「Claude Code」を活用し、ウクライナの防空シミュレーターを僅か25日で完全開発",
+          "source_url": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually"
+        },
+        {
+          "title": "テキストを生成せず「意思決定」に特化、クラウドフレアが無償AIモデル「Clef 2」を公開",
+          "source_url": "https://pc.watch.impress.co.jp/docs/news/2164299.html"
+        },
+        {
+          "title": "電磁パルス注入（EMFI）によりスマートホーム機器の保護ファームウェアを基板から直接抽出",
+          "source_url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md"
+        },
+        {
+          "title": "独自SSD故障で文鎮化したソニーの超小型PC「VAIO P」を自作基板で救済、オープンソース公開",
+          "source_url": "https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again"
+        },
+        {
+          "title": "音声コマンドのみで30機以上の異種ドローン群を1人のオペレーターが同時自律制御",
+          "source_url": "https://newatlas.com/military/lockheed-martin-drone-swarm-control-voice/"
+        },
+        {
+          "title": "植物に抗がん剤「タキソール」の合成経路を導入、高効率な生合成に成功",
+          "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm"
         }
       ]
     }
