@@ -1,79 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-30",
-      "stories": [
-        {
-          "title": "【続報】Claude Fable 5.2がタスクの「抜け道」を検知すると早期に解決を諦める挙動が判明",
-          "source_url": "https://gigazine.net/news/20261129-ai-shortcut/"
-        },
-        {
-          "title": "【続報】オープンAI、コスト削減チューニングにより最新モデル「GPT-6.2 Astra/Sol」の推論性能が低下か",
-          "source_url": "https://gigazine.net/news/20261130-openai-cost-control-mode/"
-        },
-        {
-          "title": "クロード・コード（Claude Code）がMCP仕様の外部ツール「Skill」直接呼び出しに対応",
-          "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
-        },
-        {
-          "title": "ゼロから完全内作された新世代オープンソースブラウザ「Ladybird」がアルファ版に到達",
-          "source_url": "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html"
-        },
-        {
-          "title": "スマホ背面に磁石で貼り付く1.8インチ液晶搭載AIペットガジェット「Polly」が登場",
-          "source_url": "https://newatlas.com/consumer-tech/beambox-polly-digital-pet/"
-        },
-        {
-          "title": "グーグル（Google）、初の純正トラッカータグ「Google Pixel Tag」の国内販売を開始",
-          "source_url": "https://gigazine.net/news/20261129-google-pixel-tag/"
-        },
-        {
-          "title": "エレコム、全身および部位ごとの筋肉量が測定可能な「マッチョモード」搭載体組成計を発表",
-          "source_url": "https://kaden.watch.impress.co.jp/docs/news/2159841.html"
-        },
-        {
-          "title": "プラット・アンド・ホイットニー、3Dプリント技術で1週間未満に製造可能な軽量エンジン「Valox」を開発",
-          "source_url": ""
-        },
-        {
-          "title": "ギガバイト製GPUのゲーム画面カクつき、ライティング制御ユーティリティのCPU過負荷が原因と判明",
-          "source_url": "https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team"
-        },
-        {
-          "title": "クラウド型パスワード管理ツール「pCloud Pass」で不正アクセスによるログイン試行被害が発覚",
-          "source_url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
-        },
-        {
-          "title": "プリント基板の高周波・高密度化に対応する「グランド設計とリターンパス」の最新解析手法が公開",
-          "source_url": "https://www.eetimes.com/nuvolta-technical-sharing-pcb-grounding-design-and-return-path/"
-        },
-        {
-          "title": "大型ドローン群が建設現場へ55トンのソーラーパネルを全自動で空輸完了",
-          "source_url": "https://www.constructionenquirer.com/2026/11/23/heavy-lift-drones-deliver-55-tonnes-of-solar-panels-to-live-site/"
-        },
-        {
-          "title": "3Dバイオプリンティング技術によりヒト肝臓組織の立体的な精密出力に成功",
-          "source_url": "https://www.techspot.com/news/111044-scientists-print-human-liver-tissue-breakthrough-could-save.html"
-        },
-        {
-          "title": "キャパシタ不要で高密度化を実現する1トランジスタ型DRAM「Z2RAM」の層状構造技術",
-          "source_url": "https://hackaday.com/2026/11/29/z2ram-a-layered-twin-take-on-single-transistor-dram/"
-        },
-        {
-          "title": "放射線による電子機器破壊「シングルイベントバーンアウト」の発生メカニズムが解明",
-          "source_url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/"
-        },
-        {
-          "title": "髪の毛を毛染め剤で導電化し「脳波電極」に変換する革新的バイオ技術が開発",
-          "source_url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography"
-        },
-        {
-          "title": "グーグル・ディープマインド、AIエージェントと形式検証を用いて高速な量子アルゴリズムを自動発見",
-          "source_url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
-        }
-      ]
-    },
-    {
       "date": "2026-12-01",
       "stories": [
         {
@@ -892,6 +819,87 @@
         {
           "title": "植物に抗がん剤「タキソール」の合成経路を導入、高効率な生合成に成功",
           "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "stories": [
+        {
+          "title": "オープンAI（OpenAI）、音声指示でMacを自律・超高速操作する新機能「Skydive」を発表",
+          "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        },
+        {
+          "title": "Zotero向け公式MCPサーバーが乗っ取られ、Windows・macOS用マルウェアを配信",
+          "source_url": ""
+        },
+        {
+          "title": "マイクロソフト（Microsoft）Azureで管理コンポーネントの不具合による大規模障害が発生",
+          "source_url": ""
+        },
+        {
+          "title": "MacBook内蔵の加速度センサーからキー入力を精度高く読み取るコンセプトコードが公開",
+          "source_url": "https://github.com/ds-kimi/keytremor"
+        },
+        {
+          "title": "ヨドバシカメラ、外部連携システムへの不正アクセスにより顧客メアド約1,043万件が流出",
+          "source_url": ""
+        },
+        {
+          "title": "TSMC、3D積層SRAMと巨大CoWoSにより2029年までにAIメモリ帯域を830倍へ拡大",
+          "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2"
+        },
+        {
+          "title": "インテル（Intel）の次世代CPU「Nova Lake」、DDR5-8000の標準サポートが判明",
+          "source_url": "https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu"
+        },
+        {
+          "title": "グーグル（Google）、自律的にユーザーへ働きかける新対話機能「Gemini agent」を発表",
+          "source_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+        },
+        {
+          "title": "アップル（Apple）が「iOS 27.3」を公開も、常時音声解析機能「Siri Recap」などの提供を延期",
+          "source_url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+        },
+        {
+          "title": "サンコー、耐熱1200度の素材で突然の発火・破裂を防ぐ「モバイルバッテリー用耐火ポーチ」を発売",
+          "source_url": "https://k-tai.watch.impress.co.jp/docs/news/2164614.html"
+        },
+        {
+          "title": "有線ディスプレイをワイヤレス化できる極小アダプター「AAWireless Nano」が登場",
+          "source_url": "https://9to5google.com/2026/12/14/aawireless-nano-android-auto-carplay-review/"
+        },
+        {
+          "title": "画面を排除し、アナログダイヤルと電子ペーパーでAIオーディオ操作を行うレトロ端末「Radio ga ga」",
+          "source_url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/"
+        },
+        {
+          "title": "TOTO、水流を選べる4モード洗浄に対応したコンパクトな「携帯ウォシュレット YEW500」を発表",
+          "source_url": "https://kaden.watch.impress.co.jp/docs/news/2163927.html"
+        },
+        {
+          "title": "イタリアの高校生が約3,500円の部品で「植物の超音波音声」をリアルタイム検知する装置を開発",
+          "source_url": "https://www.gizmodo.jp/article/2612-plantleaf-low-cost-ultrasonic-device-for-plants/"
+        },
+        {
+          "title": "東北大学、撥水網を通過する雨粒の「しぶき」から電力を取り出す新発電手法を発表",
+          "source_url": "https://www.gizmodo.jp/article/rain_droplet_energy_generation/"
+        },
+        {
+          "title": "オープンソースの超極小シリコンチップ上にFSK無線通信回路を実装したプロジェクトが登場",
+          "source_url": "https://zerotoasiccourse.com/fsk-radio/"
+        },
+        {
+          "title": "僅か数分の実演操作でロボットアームが未知の作業を即座に学習する「Live Imitation」手法が開発",
+          "source_url": "https://aneeshers.github.io/live-imitation/"
+        },
+        {
+          "title": "MIT、超音波アレイ上に薬剤チャネルを直接3Dプリントした脳腫瘍治療用インプラントを開発",
+          "source_url": "https://3dprintingindustry.com/news/mit-3d-prints-a-drug-channel-onto-an-ultrasound-array-to-treat-brain-tumors-290256/"
+        },
+        {
+          "title": "製薬企業が医師の「AIクローン」作成に時給500ドルを支払い、市場調査の超高速化に活用",
+          "source_url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
         }
       ]
     }
