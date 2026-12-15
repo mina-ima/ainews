@@ -1,47 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-01",
-      "stories": [
-        {
-          "title": "OpenAIがアップルを商標・機密情報の不正取得で提訴、カウンター訴訟に発展",
-          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
-        },
-        {
-          "title": "AWS、AIネイティブな統合オフィス製品群「Quick Docs」「Quick Sheets」「Quick Slides」を発表",
-          "source_url": "https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html"
-        },
-        {
-          "title": "パナソニック、卓上設置可能なUSB-C給電の小型次亜塩素酸空間除菌脱臭機「ジアイーノ F-ML1000D」を発表",
-          "source_url": "https://kaden.watch.impress.co.jp/docs/news/2160408.html"
-        },
-        {
-          "title": "パナソニック製イヤフォンを“ゲーミング化”するブームマイク付きアクセサリセット「E.S.Combo」",
-          "source_url": "https://av.watch.impress.co.jp/docs/news/2160506.html"
-        },
-        {
-          "title": "AIエージェントによる設計ミスを防止、AIONAが「REVY」に関連する3D CADの設計レビュー技術で特許取得",
-          "source_url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news012.html"
-        },
-        {
-          "title": "NVIDIA製GPU向けの完全オープンソース・クリーンルーム製Rustドライバ「Nvdriver」が登場",
-          "source_url": "https://github.com/QuixiAI/nvdriver"
-        },
-        {
-          "title": "KiCad向けにGPUをフル活用したオープンソースの電磁界シミュレーションツール「FieldForge」",
-          "source_url": "https://github.com/0xSufi/fieldforge"
-        },
-        {
-          "title": "スズキ、高齢者の移動支援などを狙うロボットカート事業を来年早々に本格始動へ",
-          "source_url": "https://asia.nikkei.com/business/automobiles/suzuki-to-launch-robotic-cart-business-early-next-year"
-        },
-        {
-          "title": "物質・材料研究機構とWestern Digital、ネオジム添加で熱アシスト磁気記録（HAMR）の書き込み信頼性を向上",
-          "source_url": "https://pc.watch.impress.co.jp/docs/news/2160555.html"
-        }
-      ]
-    },
-    {
       "date": "2026-12-02",
       "stories": [
         {
@@ -900,6 +859,39 @@
         {
           "title": "製薬企業が医師の「AIクローン」作成に時給500ドルを支払い、市場調査の超高速化に活用",
           "source_url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "stories": [
+        {
+          "title": "Google、「Gemini Live」をAIエージェントに進化させ日本でも無料提供開始",
+          "source_url": ""
+        },
+        {
+          "title": "OpenAI、Macを自律操作する新機能「Skydive」を発表",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        },
+        {
+          "title": "シャープ、亀山第2工場をルネサスに売却しパワー半導体生産へ",
+          "source_url": "https://k-tai.watch.impress.co.jp/docs/news/2165011.html"
+        },
+        {
+          "title": "【ガジェット】HUAWEI WATCH D3、血圧測定機能付きスマートウォッチが発売",
+          "source_url": "https://kaden.watch.impress.co.jp/docs/news/2164069.html"
+        },
+        {
+          "title": "【ガジェット】Nothingの「Ear (note)」、会議録音とAI文字起こし機能をケースに搭載",
+          "source_url": ""
+        },
+        {
+          "title": "丸紅情報システムズ、2D図面をAIで3Dモデル化する「theia」を販売開始",
+          "source_url": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news020.html"
+        },
+        {
+          "title": "RISC-V命令セットアーキテクチャがISO/IEC国際標準として承認",
+          "source_url": "https://www.publickey1.jp/blog/26/risc-visoiec.html"
         }
       ]
     }
