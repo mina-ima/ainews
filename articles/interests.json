@@ -1,48 +1,6 @@
 {
-  "updated_at": "2026-12-17T14:31:43.663313+09:00",
+  "updated_at": "2026-12-18T08:11:43.488653+09:00",
   "items": [
-    {
-      "title": "llama.cpp v1.0.0が初のメジャーリリース、ローカルAIエコシステムの基盤強化へ",
-      "category": "LLM・生成AI",
-      "date": "2026-11-17",
-      "source_url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-      "importance": 4
-    },
-    {
-      "title": "次世代半導体材料「酸化ガリウム」が電力ロス大幅低減でAI需要狙う",
-      "category": "半導体・チップ",
-      "date": "2026-11-17",
-      "source_url": "",
-      "importance": 4
-    },
-    {
-      "title": "Google、AI講座「Google AI プロフェッショナル認定証」を先着1万人に無料提供",
-      "category": "AIプロダクト",
-      "date": "2026-11-17",
-      "source_url": "",
-      "importance": 4
-    },
-    {
-      "title": "GoogleマップのAIチャットボットが旅行計画を自動作成、目的地間の推奨も",
-      "category": "AIプロダクト",
-      "date": "2026-11-17",
-      "source_url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-      "importance": 4
-    },
-    {
-      "title": "iPhone Duoに顔認証機能が追加、既存ハードウェアで実現",
-      "category": "ガジェット・民生機器",
-      "date": "2026-11-17",
-      "source_url": "https://techcrunch.com/2026/11/16/apple-adds-face-unlock-to-the-iphone-duo-but-its-not-face-id/",
-      "importance": 4
-    },
-    {
-      "title": "日清紡、両面実装可能なシリコンマザーボードを開発 - 実装面積を最大90%削減",
-      "category": "プリント基板・電子実装",
-      "date": "2026-11-17",
-      "source_url": "https://www.eetimes.com/silicon-motherboard-enables-double-sided-integration-of-ics-and-passive-components/",
-      "importance": 4
-    },
     {
       "title": "クロード・コード（Claude Code）がMCP仕様の外部ツール「Skill」直接呼び出しに対応",
       "category": "ソフトウェア・開発ツール",
@@ -111,6 +69,69 @@
       "category": "宇宙・航空",
       "date": "2026-12-08",
       "source_url": "https://www.tomshardware.com/tech-industry/space/china-sends-four-mice-with-wireless-brain-computer-interfaces-into-space-ai-aided-tracking-studies-microgravitys-impact-on-sleep-and-stress-for-human-missions",
+      "importance": 4
+    },
+    {
+      "title": "テトリスなどの古典ゲームが自律型ハッキングAIの攻撃を妨害できると判明",
+      "category": "セキュリティ",
+      "date": "2026-12-14",
+      "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "importance": 4
+    },
+    {
+      "title": "Google、「Gemini Live」をAIエージェントに進化させ日本でも無料提供開始",
+      "category": "AIプロダクト",
+      "date": "2026-12-16",
+      "source_url": "",
+      "importance": 5
+    },
+    {
+      "title": "OpenAI、Macを自律操作する新機能「Skydive」を発表",
+      "category": "AIプロダクト",
+      "date": "2026-12-16",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "importance": 5
+    },
+    {
+      "title": "【続報】グーグル、自然な双方向会話に対応した「Gemini Live 1」および「Gemini Live Duplex 1」を正式発表",
+      "category": "LLM・生成AI",
+      "date": "2026-12-17",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "importance": 5
+    },
+    {
+      "title": "ディープシーク（DeepSeek）、64GBメモリで動作する1bit量子化モデル「DeepSeek-V4.1-Flash」をオープンソース公開",
+      "category": "LLM・生成AI",
+      "date": "2026-12-17",
+      "source_url": "https://pc.watch.impress.co.jp/docs/news/2165435.html",
+      "importance": 4
+    },
+    {
+      "title": "アンスロピック（Anthropic）提唱の標準規格「MCP」、GitHub Copilotアプリ内で双方向アプリ機能が利用可能に",
+      "category": "ソフトウェア・開発ツール",
+      "date": "2026-12-17",
+      "source_url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "importance": 5
+    },
+    {
+      "title": "リナックス（Linux）カーネルに特権昇格の深刻な脆弱性「Dirty Wrap」が発覚",
+      "category": "セキュリティ",
+      "date": "2026-12-17",
+      "source_url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "importance": 4
+    },
+    {
+      "title": "近畿大学、身近なアミノ酸「アルギニン」の経口摂取がアルツハイマー病の病理悪化を著しく抑えることを解明",
+      "category": "医療・バイオ",
+      "date": "2026-12-17",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+      "importance": 4
+    },
+    {
+      "title": "自動車のタイヤ摩耗粉末が遠離地の氷河に到達し氷雪の反射率を低下させていることが解明",
+      "category": "材料・ナノテク",
+      "date": "2026-12-17",
+      "source_url": "https://www.nature.com/articles/d41586-026-04076-x",
       "importance": 4
     }
   ]
