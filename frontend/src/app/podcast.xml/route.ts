@@ -33,6 +33,7 @@ export function buildFeed(releases: unknown): string | null {
 <itunes:author>${e("AI Daily News")}</itunes:author>
 <itunes:explicit>${e("false")}</itunes:explicit>
 <itunes:category text="${e("Technology")}" />
+<itunes:image href="${e(`${BASE}/podcast-artwork.png`)}" />
 ${episodes.slice(0, MAX_EPISODES).map(({ date, published, url, size }) => `<item>
 <title>${e(`AI Daily News ${date}`)}</title>
 <link>${e(`${BASE}/articles/${date}`)}</link>
