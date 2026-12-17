@@ -1,43 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-03",
-      "stories": [
-        {
-          "title": "【続報】OpenAI、パーソナルAIエージェント「Dots」を月額20ドルのPlusプランへ大幅拡大",
-          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
-        },
-        {
-          "title": "Amazon AWS、企業向けにアンスロピックのClaudeをオンプレミス初提供へ",
-          "source_url": ""
-        },
-        {
-          "title": "MetaのAIエージェント専用手のひらデバイス「Muse Charm」が米国で発売開始",
-          "source_url": "https://pc.watch.impress.co.jp/docs/news/2161149.html"
-        },
-        {
-          "title": "富士フイルム、白色画素を取り入れてAF性能を飛躍的に高めたミラーレス一眼「X-T6」を発表",
-          "source_url": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor"
-        },
-        {
-          "title": "スイッチボット、ハブ単体でAI音声操作に対応する「SwitchBot ハブ4」を発売",
-          "source_url": "https://gigazine.net/news/20261202-switchbot-hub4/"
-        },
-        {
-          "title": "パナソニック、ボード対FPC接続向けに水平・垂直バリエーションを備えた「CF3」コネクタを発売",
-          "source_url": ""
-        },
-        {
-          "title": "NVIDIA、宇宙データセンターのスペースX製衛星「Starmind」向け新プラットフォームを発表",
-          "source_url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites"
-        },
-        {
-          "title": "NVIDIA、医療・がん研究向けオープンモデル「CodonFM 5B」など新モデルを多数発表",
-          "source_url": ""
-        }
-      ]
-    },
-    {
       "date": "2026-12-04",
       "stories": [
         {
@@ -920,6 +883,63 @@
         {
           "title": "自動車のタイヤ摩耗粉末が遠離地の氷河に到達し氷雪の反射率を低下させていることが解明",
           "source_url": "https://www.nature.com/articles/d41586-026-04076-x"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "stories": [
+        {
+          "title": "ブロードコムと凸版印刷の合弁会社、2027年にAIチップ向け「ガラス基板」試作ラインを稼働へ",
+          "source_url": "https://www.tomshardware.com/tech-industry/manufacturing/broadcom-is-reportedly-adding-a-glass-substrate-pilot-line-to-its-ai-chip-supply-chain-toppan-joint-venture-plans-a-15-000-sheet-a-month-line-in-singapore-for-2027"
+        },
+        {
+          "title": "【続報】米政府、密輸されたNVIDIA製AIチップを遠隔で機能停止させる技術の義務化を検討",
+          "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+        },
+        {
+          "title": "ChatGPT内で使える「PayPayプラグイン」が登場、会話に合わせてクーポンを即座に提案",
+          "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/"
+        },
+        {
+          "title": "ミストラルAI、中国製オープンモデルに対抗する超高効率な「Mistral 5 Nano / Flash」を公開",
+          "source_url": "https://mistral.ai/news/mistral-5/"
+        },
+        {
+          "title": "【ガジェット】包むだけで弁当やレトルト食品が温まる、エアロゲル素材採用の「EZ Wrapper 8」",
+          "source_url": "https://kaden.watch.impress.co.jp/docs/news/2165319.html"
+        },
+        {
+          "title": "【ガジェット】アイスランド発、タッチパネルと独自の変形ボタンで直感演奏できる小型シンセ「First Love」",
+          "source_url": "https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on"
+        },
+        {
+          "title": "【ガジェット】エレコム、スマートフォンやPCにワンタッチで接続できるノック式小型USB Type-Cメモリを発売",
+          "source_url": "https://internet.watch.impress.co.jp/docs/news/2165422.html"
+        },
+        {
+          "title": "軍用無人車両向けに3Dプリントされた「空気レスタイヤ」が米Popular Science賞を受賞",
+          "source_url": "https://3dprintingindustry.com/news/3d-printed-airless-tires-win-popular-science-award-290458/"
+        },
+        {
+          "title": "データセンターのサーバー排熱を利用して空気中から蒸留水を作り出す「AirJoule Prime」が登場",
+          "source_url": "https://www.gizmodo.jp/article/2612-datacenter-water-generation-from-server-heat/"
+        },
+        {
+          "title": "1Passwordの自動入力機能に脆弱性、ユーザー名やカード番号の一部が流出する恐れ",
+          "source_url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
+        },
+        {
+          "title": "複数のAIエージェントをGit並列環境で実行・操作できる開発ツール「Orca」がオープンソース公開",
+          "source_url": "https://gigazine.net/news/20261217-orca/"
+        },
+        {
+          "title": "吐き気や低血糖の副作用がない天然ペプチドによる新しい肥満治療法が発見",
+          "source_url": "https://www.nature.com/articles/d41586-026-04072-1"
+        },
+        {
+          "title": "ジョビー、ドバイでのエアタクシー運航計画を発表、空港〜マリーナ間を45分から10分へ短縮",
+          "source_url": "https://newatlas.com/aircraft/joby-electric-air-taxi-dubai-marina-vertiport-flights/"
         }
       ]
     }
