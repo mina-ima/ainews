@@ -1,51 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-04",
-      "stories": [
-        {
-          "title": "NSAの緊急勧告を受け、Anthropic・OpenAI・Googleなど米大手8社が「耐量子暗号（PQC）」への早期移行を強く支持",
-          "source_url": ""
-        },
-        {
-          "title": "OpenAI、一転して「Grok Build」（旧Cursor）への最新モデル「GPT-6」「Astra」提供継続へ",
-          "source_url": ""
-        },
-        {
-          "title": "【続報】NVIDIAのジェンスン・フアンCEOが米議会公聴会で証言、チップ密輸を防ぎきれなかったサプライチェーンの現実を吐露",
-          "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
-        },
-        {
-          "title": "インテルとAMDがAI分野で電撃提携、両社のMPUで稼働するAIモデルの最適化ソフトウエアを共通化",
-          "source_url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12177/"
-        },
-        {
-          "title": "NVIDIAとスペースXが提携、軌道上の宇宙データセンター向け「Space Computing」プラットフォームを発表",
-          "source_url": "https://www.engineering.com/nvidia-introduces-space-computing-for-orbital-data-centers/"
-        },
-        {
-          "title": "カセットを挿すだけでスーパーファミコンが遊べる、ディスプレイ接続対応のミニマル互換機「Epilogue SN Operator」",
-          "source_url": "https://www.gizmodo.jp/article/2612-epilogue-sn-operator-snes-cartridge-reader/"
-        },
-        {
-          "title": "重量26.4gの軽さと高い装着感を実現した骨伝導イヤホン「Shokz OpenRun Air 2」",
-          "source_url": "https://www.gizmodo.jp/article/shokz_openrun-air-2_review/"
-        },
-        {
-          "title": "コードレスで直火の美味しさを再現する、日本エー・アイ・シーの「ポータブル ガストースター」",
-          "source_url": "https://kaden.watch.impress.co.jp/docs/column_review/kaden/2156748.html"
-        },
-        {
-          "title": "安川電機、両手を使った複雑な作業を自動化するカメラ内蔵の人協働双腕AIロボットを発売",
-          "source_url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html"
-        },
-        {
-          "title": "製紙工程の副産物を利用した高強度かつ優れた耐水性を持つ環境配慮型の木工用接着剤が開発される",
-          "source_url": "https://gigazine.net/news/20261203-papermaking-byproduct-combined-cellulose/"
-        }
-      ]
-    },
-    {
       "date": "2026-12-05",
       "stories": [
         {
@@ -940,6 +895,35 @@
         {
           "title": "ジョビー、ドバイでのエアタクシー運航計画を発表、空港〜マリーナ間を45分から10分へ短縮",
           "source_url": "https://newatlas.com/aircraft/joby-electric-air-taxi-dubai-marina-vertiport-flights/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "stories": [
+        {
+          "title": "【続報】OpenAI、リアルタイム動画対話に対応した「GPT-Live-1.2」を発表",
+          "source_url": "https://openai.com/index/introducing-gpt-live-1-2/"
+        },
+        {
+          "title": "【続報】Google、次世代モデル「Gemini Helium」を正式発表",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+          "title": "【続報】Anthropic、AIによる生物学上の新発見を公開し1億ドルの研究助成を開始",
+          "source_url": "https://www.anthropic.com/conjectures"
+        },
+        {
+          "title": "【ガジェット】Insta360、電子ペーパー搭載のデジタルフォトカード「Toast」を発売",
+          "source_url": "https://www.gizmodo.jp/article/insta360-toast-digital-photo-card/"
+        },
+        {
+          "title": "【ガジェット】Nothing、ホリデーセールでイヤホン「Ear (a)」を38%OFFで販売",
+          "source_url": "https://www.gizmodo.jp/article/nothing-holiday-sale-2026/"
+        },
+        {
+          "title": "【続報】サイバー攻撃の「おとり」としてテトリスが有効と判明",
+          "source_url": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/"
         }
       ]
     }
