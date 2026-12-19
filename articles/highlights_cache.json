@@ -1,75 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-05",
-      "stories": [
-        {
-          "title": "自律型ハッキングAIエージェントを逆に返り討ちにするハニーポット「ArtexPot」が登場",
-          "source_url": "https://github.com/NebuSec/ArtexPot"
-        },
-        {
-          "title": "アリババクラウドのツールにAIエージェントへ機密情報を差し出させるプロンプトインジェクション問題が発覚",
-          "source_url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
-        },
-        {
-          "title": "【続報】クロード・コード（Claude Code）がリモートMCPサーバーのWeb直接接続や組織管理設定に対応",
-          "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
-        },
-        {
-          "title": "【続報】エヌビディア（NVIDIA）CEOフアン氏の米議会公聴会問題、過去の最高権限核機密アクセス保有報道で波紋拡大",
-          "source_url": "https://futurism.com/artificial-intelligence/jensen-huang-nuclear-security-clearance-spy"
-        },
-        {
-          "title": "AWS、マルチクラウド上の「野良AIエージェント」を全自動検出する管理ツール「AWS Continuum for agents」を発表",
-          "source_url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html"
-        },
-        {
-          "title": "アリババクラウド、超軽量・高性能なオープンモデル「Qwen4-35B-A3B」をオープンソース公開",
-          "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/"
-        },
-        {
-          "title": "【ガジェット】CMF by Nothing、牛乳パック風デザインのレトロ可愛い小型ポータブルスピーカー「Speaker S」を発表",
-          "source_url": "https://www.gizmodo.jp/article/2612-cmf-speaker-s-review/"
-        },
-        {
-          "title": "【ガジェット】PFU、HHKB 30周年を記念した33万円の超高級アルミ削り出しモデル「HHKB Professional Elite」を一般発売",
-          "source_url": "https://pc.watch.impress.co.jp/docs/news/2162103.html"
-        },
-        {
-          "title": "【ガジェット】名門パソコンブランド「コモドール（Commodore）」がレトロスタイルのガラケーと独自通信サービスで復活",
-          "source_url": "https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/"
-        },
-        {
-          "title": "継ぎ目のない1体成型3Dプリントで作られた画面なしフィットネスバンド「Lattice」が登場",
-          "source_url": ""
-        },
-        {
-          "title": "超高出力レーザーで岩盤を溶融穿孔し、どこでも地熱発電を可能にする次世代掘削技術が登場",
-          "source_url": "https://newatlas.com/energy/terrawave-laser-drilling-geothermal-rock-quaise/"
-        },
-        {
-          "title": "ステッピングモータードライバー「TMC2208」の内部回路ダイを詳細解析、電子基板の駆動精度向上の要が判明",
-          "source_url": "https://hackaday.com/2026/12/04/a-look-at-the-tmc2208-stepper-driver-die/"
-        },
-        {
-          "title": "コグネックス（Cognex）、インテルの3Dビジョン・ロボティクス部門「RealSense」の買収を完了",
-          "source_url": "https://www.engineering.com/cognex-completes-acquisition-of-realsense/"
-        },
-        {
-          "title": "キムチ由来の益生菌が体内のナノプラスチックを吸着して排出を促進させる効果を発見",
-          "source_url": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm"
-        },
-        {
-          "title": "超低軌道（VLEO）宇宙空間で大気を吸入して推進する新世代衛星エンジンの開発競争が激化",
-          "source_url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
-        },
-        {
-          "title": "淡水微細藻類を原料に高強度なパーツを出力する3Dプリント用バイオ複合材料が開発",
-          "source_url": ""
-        }
-      ]
-    },
-    {
       "date": "2026-12-06",
       "stories": [
         {
@@ -924,6 +855,91 @@
         {
           "title": "【続報】サイバー攻撃の「おとり」としてテトリスが有効と判明",
           "source_url": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "stories": [
+        {
+          "title": "【続報】オープンAI（OpenAI）の自律PC操作機能「Skydive」、早くもWindows向け公式アプリへ提供拡大",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+        },
+        {
+          "title": "【続報】グーグル（Google）「プロジェクト・ゼロ」、リナックス（Linux）の深刻な脆弱性を単一TCP接続で再現可能と実証",
+          "source_url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+        },
+        {
+          "title": "ギットハブ（GitHub）、耐量子暗号（PQC）移行を支援する脆弱性自動検知機能を「AI Scan」に追加",
+          "source_url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/"
+        },
+        {
+          "title": "ギットラボ（GitLab.com）、耐量子暗号（PQC）対応のSSH鍵サポートを正式開始",
+          "source_url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/"
+        },
+        {
+          "title": "1Password、偽の採用面接を装う高度な標的型サイバー攻撃を受け企業内Linux端末の利用を全面停止へ",
+          "source_url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+        },
+        {
+          "title": "マニフォールド（Manifold）、AIによる自律サイバー攻撃を騙して阻止するオープンソースWebデコイ「Chicane」を公開",
+          "source_url": "https://www.manifold.security/blog/chicane-open-source-web-decoy"
+        },
+        {
+          "title": "【続報】アンスロピック（Anthropic）の「クロード・コード（Claude Code）」、MCP経由のSkills呼び出しが正式版（GA）へ",
+          "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+        },
+        {
+          "title": "100年前の「テスラバルブ」構造を半導体に応用、電子流の整流制御で逆方向抵抗が最大40倍に",
+          "source_url": "https://gigazine.net/news/20261219-electron-tesla-valve/"
+        },
+        {
+          "title": "【続報】グーグル（Google）の次世代高速モデル「Gemini Helium」、GitHub Copilotで一般提供開始",
+          "source_url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
+        },
+        {
+          "title": "【ガジェット】エレコム（ELECOM）、高寿命で約2000回繰り返し使える10000mAhの「半固体モバイルバッテリー」を発売",
+          "source_url": "https://internet.watch.impress.co.jp/docs/news/2165400.html"
+        },
+        {
+          "title": "【ガジェット】富士通（Fujitsu）、画面キャプチャやAI指示に最適化した横スクロール対応マウス「FMV Mouse X」を発表",
+          "source_url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/"
+        },
+        {
+          "title": "【ガジェット】VITURE、6DoF対応で152インチ大画面を体感できる『サイバーパンク』コラボXRグラス「Luma Cyber Ultra」を発表",
+          "source_url": "https://www.gizmodo.jp/article/viture-luma-cyber-ultra_smart-glasses/"
+        },
+        {
+          "title": "【ガジェット】天空、レトロ意匠のAndroid搭載小型携帯ゲーム機「AYANEO POCKET MICRO 2」の国内予約を開始",
+          "source_url": "https://pc.watch.impress.co.jp/docs/news/2166090.html"
+        },
+        {
+          "title": "NASAとジョンズ・ホプキンス大学、3Dプリント金属部品の破損を防ぐ「デジタルツイン」共同開発へ",
+          "source_url": "https://3dprintingindustry.com/news/nasa-and-johns-hopkins-partner-on-five-year-program-to-make-3d-printed-superalloys-tougher-290434/"
+        },
+        {
+          "title": "わずか30ドルのレゴ（LEGO）ブロックをフレームに組み込んだ200ドル未満のDIY 3Dプリンターが開発",
+          "source_url": "https://www.engadget.com/2345277/lego-brick-3d-printer-diy-github-project/"
+        },
+        {
+          "title": "大阪大学と東海理化、電波を利用してEVを非接触充電パイルへ精密誘導する支援システムを開発",
+          "source_url": "https://newatlas.com/automotive/osaka-tokai-rika-radio-parking-guide-wireless-charging/"
+        },
+        {
+          "title": "音声解析により1分未満でアルツハイマー病の初期兆候を検知するAI技術が開発",
+          "source_url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm"
+        },
+        {
+          "title": "カナダの土壌から既存耐性菌に対抗する新たな結核菌特化型抗生物質を発見",
+          "source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/"
+        },
+        {
+          "title": "リチウムイオン電池の4分急速充電と80%のコスト削減を可能にする新型黒鉛製造工法が登場",
+          "source_url": "https://newatlas.com/energy/tmf-graphite-production-process/"
+        },
+        {
+          "title": "5ドルのマイコン「ESP32-S3」単体でモデムやSIMカード不要のLTE通信を実現する「NoModem」が登場",
+          "source_url": "https://github.com/jonathanmuller/NoModem"
         }
       ]
     }
