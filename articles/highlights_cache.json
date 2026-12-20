@@ -1,87 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-06",
-      "stories": [
-        {
-          "title": "アンスロピック、AI「Claude」のApple Watch対応を開始、全プランで音声直接対話が可能に",
-          "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/"
-        },
-        {
-          "title": "ミストラル（Mistral AI）、車体衝突シミュレーションに特化した基盤モデル「Crashtral」を発表",
-          "source_url": "https://gigazine.net/news/20261205-crashtral-mistral-crash-dynamics/"
-        },
-        {
-          "title": "オープンAI、位相幾何学の超難問「滑らかな4次元ポアンカレ予想」をAIモデルで反例提示し反証に成功",
-          "source_url": "https://www.nature.com/articles/d41586-026-03994-0"
-        },
-        {
-          "title": "AWS、「AWS AI Factories」でオンプレミス顧客環境へClaudeやChatGPTのモデル展開を可能に",
-          "source_url": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html"
-        },
-        {
-          "title": "グーグル、「Gemini API」で会話途中に指示やツールを動的変更できる新機能を提供開始",
-          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
-        },
-        {
-          "title": "【続報】オープンAIとアンスロピック、未公開AIによる既存暗号の弱点発見を共同声明で公表、耐量子暗号への移行を2027年前半へ前倒し",
-          "source_url": "https://www.anthropic.com/news/joint-statement-cryptography"
-        },
-        {
-          "title": "米FBI、自律型AIフレームワークを悪用した政府・重要インフラへの標的型サイバー攻撃に警戒勧告",
-          "source_url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
-        },
-        {
-          "title": "グーグル（Google）、P-256暗号鍵を用いたWeb証明書の信頼を2027年3月に停止へ",
-          "source_url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
-        },
-        {
-          "title": "【続報】クロード・コード（Claude Code）v2.1.337公開、エンタープライズ管理コンソールからのHooks一括適用に対応",
-          "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
-        },
-        {
-          "title": "【続報】アップルの折りたたみ機「iPhone Duo」、交換用スクリーンの世界的な部品不足が表面化",
-          "source_url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"
-        },
-        {
-          "title": "ペブル創業者の新会社、75ドルの低価格AIスマートリング「Index 01」を発表",
-          "source_url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
-        },
-        {
-          "title": "天空、5.5型画面とバッテリーを丸ごと内蔵したポケットサイズPC「TENKU PICO 5」を国内発表",
-          "source_url": "https://pc.watch.impress.co.jp/docs/news/2162038.html"
-        },
-        {
-          "title": "CIO、厚さ約12mmで8000mAhの超スリムQi2対応モバイルバッテリー「SMARTCOBY SLIM II」を発売",
-          "source_url": "https://www.gizmodo.jp/article/310101-2612-amazon-ciosmartcobyslim-tsh/"
-        },
-        {
-          "title": "搬送中に段ボール側面に高速ダイレクト印刷する自動化包装ロボットシステムが開発",
-          "source_url": "https://www.gizmodo.jp/article/2612-sailor-robotics-box-printing/"
-        },
-        {
-          "title": "前腕部の皮膚をまるごとタッチパッド化するウェアラブル超音波アレイセンサーが登場",
-          "source_url": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/"
-        },
-        {
-          "title": "プリント基板（PCB）設計における「テストポイント配置」の重要性と自動検査の落とし穴",
-          "source_url": "https://hackaday.com/2026/12/05/dont-forget-the-test-points/"
-        },
-        {
-          "title": "ローソン、ロボットが自動で中華鍋を振って店内調理する本格ラーメンを店舗限定で発売",
-          "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/"
-        },
-        {
-          "title": "TSMC、米アリゾナ工場に1000億ドル（約15兆円）の追加投資を決定、AI向け先端チップ需要急増に対応",
-          "source_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
-        },
-        {
-          "title": "エンブラエルE195-E2、民間旅客機として世界初の「完全自動離陸システム」の商業運航認可を取得",
-          "source_url": "https://newatlas.com/aircraft/embraer-auto-takeoff-system-eats-commerical-certification/"
-        }
-      ]
-    },
-    {
       "date": "2026-12-07",
       "stories": [
         {
@@ -940,6 +859,79 @@
         {
           "title": "5ドルのマイコン「ESP32-S3」単体でモデムやSIMカード不要のLTE通信を実現する「NoModem」が登場",
           "source_url": "https://github.com/jonathanmuller/NoModem"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "stories": [
+        {
+          "title": "オープンAI、「ミレニアム懸賞問題」をAIが新たに解決したと主張",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+        },
+        {
+          "title": "アンスロピック、次期ClaudeでのLLM研究制限を発表―安全性優先に「競争阻害」の批判も",
+          "source_url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/"
+        },
+        {
+          "title": "グーグル・ディープマインドの安全性研究責任者が退職、「AI版チェルノブイリ」への危機感を警告",
+          "source_url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/"
+        },
+        {
+          "title": "【続報】Googleの対話履歴タイトルが外部から閲覧可能な脆弱性が判明、GeminiのAPI仕様に不備",
+          "source_url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+        },
+        {
+          "title": "1Password、LinkedInの偽採用面接を発端とする侵入調査を完了、Linux社内利用停止を決定",
+          "source_url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/"
+        },
+        {
+          "title": "【続報】オープンソースのJavaScriptランタイム「Bun 1.5」公開、Claude Codeの省メモリ化に貢献したAOTコンパイラを一般開放",
+          "source_url": "https://thenewstack.io/bun-javascript-aot-compiler/"
+        },
+        {
+          "title": "【続報】米上院、NVIDIAチップ迂回密輸疑惑を受け半導体輸出規制を大幅強化する法案を可決",
+          "source_url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal"
+        },
+        {
+          "title": "【続報】メタのAIエージェント「Muse」、会話内容をFB・Instagramのターゲティング広告に活用へ",
+          "source_url": "https://adage.com/technology/meta/aa-muse-data-advertising-policy/"
+        },
+        {
+          "title": "【ガジェット】Cayin、米軍用真空管を2基搭載した超弩級ポータブルCDプレーヤー「CP6」を発売",
+          "source_url": "https://www.gizmodo.jp/article/cayin-cp6/"
+        },
+        {
+          "title": "【ガジェット】超小型メカニカルキーに液晶とカメラを内蔵したキースイッチ型トイカメラ「S171」が登場",
+          "source_url": "https://www.gizmodo.jp/article/keyboard-keychain-toy-camera/"
+        },
+        {
+          "title": "【ガジェット】Rolling Square、液晶画面をあえて排し現像プリントが自宅に届くデジタルカメラ「Await」を発表",
+          "source_url": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/"
+        },
+        {
+          "title": "米FSP、停電時もPCと画面を10分間稼働させるLiFePO4バッテリー内蔵電源ユニット「EnerXCube」を発表",
+          "source_url": "https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out"
+        },
+        {
+          "title": "太陽光を135倍濃縮して人工水晶で受け止め、1000℃超のクリーン熱源を生み出す新技術が登場",
+          "source_url": "https://www.gizmodo.jp/article/2612-artificial-quartz-solar-heat-1000-degrees/"
+        },
+        {
+          "title": "JX金属、光通信向けInP（インジウムリン）基板の供給拡大へ独自技術で参入障壁を構築",
+          "source_url": "https://xtech.nikkei.com/atcl/nxt/column/18/02127/00212/"
+        },
+        {
+          "title": "大日本印刷、人型ロボット向けに防水・防じん機能性フィルム部材を本格開発へ",
+          "source_url": "https://xtech.nikkei.com/atcl/nxt/column/18/03727/121500009/"
+        },
+        {
+          "title": "紙製ボトルを1カ月完全防水にする無毒ハイブリッドコーティングが開発、脱プラに前進",
+          "source_url": "https://newatlas.com/materials/biodegradable-paper-bottles-hybrid-coating/"
+        },
+        {
+          "title": "【ガジェット】わずか5ドルのESP32マイコン基板だけでDECT基地局を完全エミュレートする「ESP-DECT」が公開",
+          "source_url": "https://github.com/gianklug/esp-dect"
         }
       ]
     }
