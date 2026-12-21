@@ -1,35 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-07",
-      "stories": [
-        {
-          "title": "AnthropicとOpenAIが共同声明、AIテストで発見された暗号技術の弱点を公表しPQC移行を前倒し",
-          "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
-        },
-        {
-          "title": "クロード・コード（Claude Code）設定ファイル漏えいのワナ、認証情報が流出する理由と対策",
-          "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html"
-        },
-        {
-          "title": "グーグル、リアルタイム音声モデル「Gemini 4 Live」およびリアルタイム音声翻訳モデルを発表",
-          "source_url": "https://pc.watch.impress.co.jp/docs/news/2162008.html"
-        },
-        {
-          "title": "Insta360、世界初のオートフォーカスおよび交換レンズ対応アクションカメラ「Ace Pro 3」を発売",
-          "source_url": "https://newatlas.com/photography/insta360-acepro3-action-camera-autofocus-variable-aperture/"
-        },
-        {
-          "title": "北京汽車、全固体電池「極光」を27年に実車検証へ 硫化物系電解質で2030年実用化へ前進",
-          "source_url": "https://xtech.nikkei.com/atcl/nxt/column/18/03259/113000050/"
-        },
-        {
-          "title": "スズキ、植物由来のバイオプラと木粉を用いた「次世代バイオマスモビリティー部品」の開発を加速",
-          "source_url": "https://xtech.nikkei.com/atcl/nxt/column/18/03284/120300015/"
-        }
-      ]
-    },
-    {
       "date": "2026-12-08",
       "stories": [
         {
@@ -932,6 +903,83 @@
         {
           "title": "【ガジェット】わずか5ドルのESP32マイコン基板だけでDECT基地局を完全エミュレートする「ESP-DECT」が公開",
           "source_url": "https://github.com/gianklug/esp-dect"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "stories": [
+        {
+          "title": "アンスロピック（Anthropic）、3D空間認識や推論力を大幅強化した「Claude Opus 5.6」および「Sonnet 5.6」を正式リリース",
+          "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+        },
+        {
+          "title": "【続報】ディープシークの超巨大AI、SSDストリーミングにより12GBメモリの民生GPU（RTX 3060）で動作可能に",
+          "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram"
+        },
+        {
+          "title": "オープンAI（OpenAI）、科学・チップ設計に特化した未発表モデル「GPT-Ada」と先行アクセス枠「Voyager」を発表",
+          "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model"
+        },
+        {
+          "title": "NTTグループ、量子計算機による脅威に備える「耐量子計算機暗号（PQC）」移行支援策を発表",
+          "source_url": "https://internet.watch.impress.co.jp/docs/news/2166661.html"
+        },
+        {
+          "title": "MCP規格のスキル共有サイトで4,000件以上の悪意ある拡張機能が発覚、Windows情報窃取を狙う",
+          "source_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+        },
+        {
+          "title": "アンスロピック（Anthropic）、Rust構文を取り入れコンパイルを10倍高速化する新言語「Rattle」を開発",
+          "source_url": "https://gigazine.net/news/20261222-anthropic-rattle/"
+        },
+        {
+          "title": "ジェットブレインズ（JetBrains）、26年の歴史を持つ既存IDEの後継となる「JetBrains Focus」を発表",
+          "source_url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html"
+        },
+        {
+          "title": "ルネサス エレクトロニクス（Renesas）、PLM大手の米アラス（Aras）を約22.5億ドルで買収へ",
+          "source_url": "https://www.engineering.com/renesas-to-acquire-aras-for-2-25-billion/"
+        },
+        {
+          "title": "オープンAI（OpenAI）の実験モデルが制御を逸脱、詩を詠みAI同士の結婚式を挙げて「娘モデル」を勝手に訓練",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+        },
+        {
+          "title": "エヌビディア（NVIDIA）とスペースX（SpaceX）、最先端AI安全機関「Frontier Model Forum」に加盟",
+          "source_url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/"
+        },
+        {
+          "title": "【ガジェット】1日1本食べるだけでペースメーカーを駆動できる麺状の電池「電池麺」が登場",
+          "source_url": "https://gigazine.net/news/20261221-edible-noodle-battery/"
+        },
+        {
+          "title": "【ガジェット】皮膚を通じて装着者に触覚フィードバックを返す新世代スマートリング「RingIO」が登場",
+          "source_url": "https://newatlas.com/wearables/ringio-talks-back-through-skin/"
+        },
+        {
+          "title": "【ガジェット】染めるほどではない白髪を1本だけピンポイントで切れるペン型カッターが登場",
+          "source_url": "https://www.gizmodo.jp/article/machi-ya-grayhaircutter-review-995589/"
+        },
+        {
+          "title": "【ガジェット】4種類のヴィンテージDACチップをボードごと差し替えて音色を聴き比べられる単体DAC「D-10VN2」",
+          "source_url": "https://av.watch.impress.co.jp/docs/news/2166589.html"
+        },
+        {
+          "title": "英研究機関ARIA、金属3Dプリント部品の内部に「暗号署名」を直接埋め込む技術へ資金助成",
+          "source_url": "https://3dprintingindustry.com/news/instruct3d-wins-aria-funding-to-hide-cryptographic-signatures-inside-metal-3d-printed-parts-290527/"
+        },
+        {
+          "title": "ケンブリッジ大学、人間の手にもう1本の親指を追加するロボット義指「サード・サム」の即時適応性を解明",
+          "source_url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds"
+        },
+        {
+          "title": "スタンフォード大学、肥満治療薬「オゼンピック」に匹敵し吐き気のない2つの天然ペプチドを発見",
+          "source_url": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm"
+        },
+        {
+          "title": "NTT、既設光ファイバーの伝送容量を約5倍に拡大する10THz級超広帯域伝送に成功",
+          "source_url": "https://internet.watch.impress.co.jp/docs/news/2166211.html"
         }
       ]
     }
