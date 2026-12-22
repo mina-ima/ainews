@@ -1,67 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-08",
-      "stories": [
-        {
-          "title": "オープンAIやエヌビディアなど主要各社、AIエージェントの相互連携規格で提携",
-          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
-        },
-        {
-          "title": "【続報】アマゾンのオープンAIモデル「Amazon Ergo」とClaudeのコードレビュー性能比較が判明",
-          "source_url": "https://kodus.io/en/amazon-ergo-vs-claude/"
-        },
-        {
-          "title": "脳内の微細な電気信号を高精度に撮影する「量子ダイヤモンド顕微鏡」が開発",
-          "source_url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/"
-        },
-        {
-          "title": "インテル、露光限界の9倍に達する巨大先端パッケージの生産を開始",
-          "source_url": "https://pc.watch.impress.co.jp/docs/news/2162539.html"
-        },
-        {
-          "title": "【続報】エヌビディア取締役会、フアンCEO復帰に伴う説明不十分として株主から訴訟を提起される",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs"
-        },
-        {
-          "title": "【ガジェット】テクノ、回転式ターンテーブルでレンズを切り替える新コンセプトスマホを発表",
-          "source_url": "https://newatlas.com/mobile-technology/tecno-lenses-turntable-one-sensor-full-focal-architecture/"
-        },
-        {
-          "title": "【ガジェット】脱スマホを目指す「ライト・フォン III」にオープンソースのツールライブラリが登場",
-          "source_url": "https://www.engadget.com/2338199/the-light-phone-iii-now-has-a-third-party-library-of-apps-and-tools/"
-        },
-        {
-          "title": "【ガジェット】目を見て1000通りの表情で会話する卓上AIロボット「NIA」が国内クラウドファンディング開始",
-          "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003788/"
-        },
-        {
-          "title": "ミュンヘン大学病院、安価なデスクトップ3Dプリンターをバイオプリンティング装置へ自作改造",
-          "source_url": ""
-        },
-        {
-          "title": "テスラとスペースX、企業価値評価の不一致により合併協議を正式に終了",
-          "source_url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
-        },
-        {
-          "title": "東洋製缶GHD、酵素を用いてポリ乳酸プラスチックを僅か2時間で原料に還元する技術を開発",
-          "source_url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12212/"
-        },
-        {
-          "title": "シグナル・パワーインテグリティを担保するプリント基板設計の標準ワークフローが提案",
-          "source_url": "https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff/"
-        },
-        {
-          "title": "MIT、ゼムクリップ並みに軽い自律飛行マイクロロボットの開発に成功",
-          "source_url": "https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot/"
-        },
-        {
-          "title": "中国、ワイヤレス脳・コンピューター・インターフェース搭載のマウス4匹を宇宙へ打上げ",
-          "source_url": "https://www.tomshardware.com/tech-industry/space/china-sends-four-mice-with-wireless-brain-computer-interfaces-into-space-ai-aided-tracking-studies-microgravitys-impact-on-sleep-and-stress-for-human-missions"
-        }
-      ]
-    },
-    {
       "date": "2026-12-09",
       "stories": [
         {
@@ -980,6 +919,51 @@
         {
           "title": "NTT、既設光ファイバーの伝送容量を約5倍に拡大する10THz級超広帯域伝送に成功",
           "source_url": "https://internet.watch.impress.co.jp/docs/news/2166211.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "stories": [
+        {
+          "title": "【続報】アンスロピック（Anthropic）、AIの高度化に伴い「Claude Opus 5.6」および「Sonnet 5.6」の全プランでデータ保持を義務化",
+          "source_url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models"
+        },
+        {
+          "title": "【続報】オープンAI（OpenAI）、チップ設計やゲーム開発を支援する新モデル「GPT-Ada」と「Voyager」プログラムを発表",
+          "source_url": "https://openai.com/index/voyager"
+        },
+        {
+          "title": "オープンAIの次世代AIエージェント「GPT-6.3 Astra」が金融サービス向け機能を大幅強化",
+          "source_url": "https://openai.com/index/chatgpt-financial-services-updates"
+        },
+        {
+          "title": "【続報】米上院、NVIDIAチップの迂回密輸問題を受け半導体輸出規制を大幅強化する法案を可決",
+          "source_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+        },
+        {
+          "title": "【続報】スペースX、史上初となる「スターシップ」発射塔アームでのダブルキャッチに成功",
+          "source_url": "https://www.scmp.com/news/world/united-states-canada/article/3379044/spacex-scores-historic-starship-double-catch-drive-full-rocket-reusability"
+        },
+        {
+          "title": "【続報】メタ（Meta）、AIエージェント「Muse」同士が連携して自動調整を行う「Muse Network」を発表",
+          "source_url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+        },
+        {
+          "title": "【ガジェット】カマートン、平面磁界ドライバの振動板を従来の6分の1に薄型化した超高級ヘッドフォン「Binom-ER III」を発表",
+          "source_url": ""
+        },
+        {
+          "title": "【ガジェット】水月雨（MOONDROP）、5つの入力系統を備えたブランド初のアクティブスピーカー「MM3A」を発売",
+          "source_url": ""
+        },
+        {
+          "title": "【ガジェット】フェンダー、K-popグループ「BTS」とコラボしたオールブラックデザインのインスタントカメラ「Instax Square 2 BTS Edition」が登場",
+          "source_url": "https://www.dpreview.com/news/fujifilms-instax-square-2-bts-edition-is-an-all-black-camera-built-around-the-bi/"
+        },
+        {
+          "title": "Linux 7.5カーネル、AIアシスタントを活用したパッチ適用により安価なUSBフラッシュドライブの書き込み速度が最大3倍に向上",
+          "source_url": "https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant"
         }
       ]
     }
