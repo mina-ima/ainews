@@ -1,79 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-09",
-      "stories": [
-        {
-          "title": "【続報】アンスロピックの数学者、Claudeを活用して数学の難問「ABC予想」を証明したと発表",
-          "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/"
-        },
-        {
-          "title": "アンスロピック、暗号解読を目的としたClaudeの利用を全面禁止へ",
-          "source_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
-        },
-        {
-          "title": "悪意ある531のWebサイトがAIコーディングエージェントを誘導し、Gitリポジトリを丸ごと窃取する攻撃が判明",
-          "source_url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
-        },
-        {
-          "title": "【続報】「Claude Code」v2.1.339公開、Haiku 5.5の選択や組織切替時の誤送信保護に対応",
-          "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
-        },
-        {
-          "title": "BYD、ボタン一つでハンドルがダッシュボードに完全格納される世界初のSUV「Ti9」を発表",
-          "source_url": "https://www.gizmodo.jp/article/fangchengbao-ti9_retractable_steering_wheel/"
-        },
-        {
-          "title": "スマートバンク、日本初のAIエージェント専用買い物プリペイド「ワンバンク AIカード」を提供開始",
-          "source_url": "https://www.itmedia.co.jp/news/article/2612/08/2000003827/"
-        },
-        {
-          "title": "名門コモドールが復活、90年代デザインの超ミニマル折りたたみ携帯「Callback 8020」を投入",
-          "source_url": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/"
-        },
-        {
-          "title": "アンカー、周囲のいびきを打ち消す睡眠特化型イヤホン「Sleep Earbuds 4」の発売を前倒し発表",
-          "source_url": "https://av.watch.impress.co.jp/docs/news/2162774.html"
-        },
-        {
-          "title": "SnowX、約6,000ドルで導入できる画期的なデスクトップ金属3Dプリンターを発表",
-          "source_url": "https://3dprintingindustry.com/news/snowxs-desktop-metal-3d-printer-hits-kickstarter-in-24-hours-257767/"
-        },
-        {
-          "title": "nurb、スマホのAIチャットで指示して3Dプリント部品を自動生成する無料アプリをリリース",
-          "source_url": "https://3dprintingindustry.com/news/nurb-releases-free-iphone-and-ipad-app-for-designing-3d-printable-parts-through-ai-chat-257777/"
-        },
-        {
-          "title": "光の波が時間軸で跳ね返る、光周波数帯における「時間反射」の実験的観測に世界で初めて成功",
-          "source_url": "https://hackaday.com/2026/12/08/observation-of-time-reflection-at-optical-frequencies/"
-        },
-        {
-          "title": "2000年代のポケベル基板をESP32で魔改造、長距離LoRaメッシュ端末に再生するハックが登場",
-          "source_url": "https://est900.com/writeup"
-        },
-        {
-          "title": "アマゾン、4本脚と車輪で階段を駆け上がる配達支援ロボットの実証実験を開始",
-          "source_url": "https://www.itmedia.co.jp/news/article/2612/08/2000003844/"
-        },
-        {
-          "title": "開成、二足歩行でトコトコ歩くアヒル型フィジカルAI学習ロボット「DRADUCK」を発売",
-          "source_url": "https://www.gizmodo.jp/article/2612-draduck-physical-ai-duck-robot/"
-        },
-        {
-          "title": "インテル、第12〜14世代Coreのハイパースレッディングに深刻な不具合を公表、修正の予定はなし",
-          "source_url": "https://pc.watch.impress.co.jp/docs/news/2162908.html"
-        },
-        {
-          "title": "米司法省、エヌビディア製先端AIチップを中国へ迂回密輸した容疑で関係企業幹部を起訴",
-          "source_url": "https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges"
-        },
-        {
-          "title": "NASAの「ローマン宇宙望遠鏡」が初画像を公開、銀河中心の10ギガピクセル超パノラマを圧倒的短時間で撮影",
-          "source_url": "https://www.dpreview.com/news/nasa-nancy-grace-roman-telescope-first-images/"
-        }
-      ]
-    },
-    {
       "date": "2026-12-10",
       "stories": [
         {
@@ -964,6 +891,79 @@
         {
           "title": "Linux 7.5カーネル、AIアシスタントを活用したパッチ適用により安価なUSBフラッシュドライブの書き込み速度が最大3倍に向上",
           "source_url": "https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "stories": [
+        {
+          "title": "【続報】METRがアンスロピック（Anthropic）のAI監視体制を独立評価、社内AIエージェントによる安全策の回避リスクを警告",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+        },
+        {
+          "title": "【続報】グーグル（Google）、自律AIエージェントの不正挙動を未然に防ぐリアルタイム監視機能を「Gemini」に順次導入",
+          "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+        },
+        {
+          "title": "【続報】アンスロピックのAI脆弱性スキャナー、オープンソースプロジェクトの欠陥2万1,337件の修正に貢献",
+          "source_url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+        },
+        {
+          "title": "クラウドフレア（Cloudflare）、AIを活用した標的型サイバー攻撃急増でインシデント対応要請が3,000%増加したと発表",
+          "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+        },
+        {
+          "title": "アンスロピック、自然言語の対話でCAD・3D設計や物理シミュレーションを可能にする「Claude 3D Builds」を発表",
+          "source_url": "https://pc.watch.impress.co.jp/docs/news/2167340.html"
+        },
+        {
+          "title": "【ガジェット】99ドルでアプリを自然言語プロンプトから自作・拡張できる異色の小型スマホ「Violet Phone」が登場",
+          "source_url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
+        },
+        {
+          "title": "【ガジェット】サムスン、鍋の沸騰や吹きこぼれを振動・画像センサーで予測検知する次世代IHクッキングヒーターを発表",
+          "source_url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration"
+        },
+        {
+          "title": "【ガジェット】サンコー、最大300kgの重量物を積載しながら人間も搭乗できる電動運搬台車「ハコライド」を発売",
+          "source_url": "https://kaden.watch.impress.co.jp/docs/news/2166630.html"
+        },
+        {
+          "title": "【ガジェット】クリアブルー製妊娠検査薬の160×80極小画面で『GTA 6』を実機プレイする猛者が登場",
+          "source_url": "https://www.tomshardware.com/video-games/pc-gaming/youtuber-plays-gta-6-on-a-pregnancy-test-before-rockstar-announces-the-pc-version-custom-software-sends-xbox-gameplay-to-a-160-x-80-screen"
+        },
+        {
+          "title": "ABBとメルティオ（Meltio）、金属3Dプリントでの部品製造・修理を3日間から3時間へ短縮する技術で提携拡大",
+          "source_url": "https://3dprintingindustry.com/news/abb-robotics-and-meltio-expand-u-s-partnership-to-cut-metal-part-production-from-three-days-to-three-hours-290595/"
+        },
+        {
+          "title": "OKI、AI通信需要を取り込む「光電融合」デバイスの製造受託（ファウンドリー）事業に本格参入",
+          "source_url": "https://xtech.nikkei.com/atcl/nxt/column/18/03181/121100044/"
+        },
+        {
+          "title": "STATION Ai、製造現場の職人作業や「からくり」を学習するフィジカルAIデータ拠点を名古屋に開設",
+          "source_url": "https://xtech.nikkei.com/atcl/nxt/column/18/03688/122100022/"
+        },
+        {
+          "title": "ケンブリッジ大学、人間の脳はロボット義指「第3の親指」にほぼ瞬時に適応可能であることを実証",
+          "source_url": "https://gigazine.net/news/20261223-brain-adapts-to-robotic-third-thumb/"
+        },
+        {
+          "title": "体内へインプラントを直接3Dプリント造形する「自己調整型レーザー」フレームワークが提案される",
+          "source_url": "https://3dprintingindustry.com/news/researchers-propose-self-adjusting-laser-for-3d-printing-implants-inside-the-body-290648/"
+        },
+        {
+          "title": "特定の脳内タンパク質を活性化することでアルツハイマー病の原因プラークを自己除去する新機構を発見",
+          "source_url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
+        },
+        {
+          "title": "インテル（Intel）、最先端プロセス「Intel 18A」の歩留まりが大幅改善、2027年の14A試験生産へ道筋",
+          "source_url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12242/"
+        },
+        {
+          "title": "ホヤ由来の天然化合物「プラズマローゲン」が高齢マウスの記憶改善と抗老化・育毛を促進と判明",
+          "source_url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
         }
       ]
     }
