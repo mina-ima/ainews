@@ -1,83 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-11",
-      "stories": [
-        {
-          "title": "シーメンス、製造業向け設計基盤「Designcenter」を更新しMCP対応のAIエージェントを統合",
-          "source_url": "https://www.engineering.com/siemens-updates-designcenter-with-industrial-ai-tools/"
-        },
-        {
-          "title": "村田製作所、AIサーバー向け超小型積層セラミックコンデンサ（MLCC）の需要急増で高収益を達成",
-          "source_url": "https://asia.nikkei.com/business/technology/artificial-intelligence/murata-turns-tiny-capacitors-into-big-profits-for-latest-bet-on-ai"
-        },
-        {
-          "title": "メタ、5種の計測機器に対応したオープンな汎用脳波AI基盤「Universal Brain Model」を公開",
-          "source_url": "https://github.com/facebookresearch/universal-brain"
-        },
-        {
-          "title": "【続報】エヌビディア、台湾顧客向け出荷を巡り輸出規制違反の罰金リスクを警告、フアンCEOの年俸は1ドルに",
-          "source_url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material"
-        },
-        {
-          "title": "インフィニオン、次世代パワー半導体「GaN」を搭載した車載充電器を試作",
-          "source_url": "https://xtech.nikkei.com/atcl/nxt/column/18/03259/120900055/"
-        },
-        {
-          "title": "米議会、オープンウェイトAIの重み公開禁止やKYC義務化を盛り込んだ2つの新法案を提出",
-          "source_url": "https://twitter.com/superalesha/status/2130956967006908910"
-        },
-        {
-          "title": "中国AI開発のディープシーク、上海市場でのIPOに向けて企業価値2500億ドルを目指すとの報道",
-          "source_url": "https://maccus.fr/en/deepseek-ipo-250-billion/"
-        },
-        {
-          "title": "グーグル、アプリ内蔵型の超高精度音声認識モデル「Gemini Transcribe 1」を発表",
-          "source_url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
-        },
-        {
-          "title": "【ガジェット】Nothing、充電ケース自体に会議録音とAI文字起こし機能を備えた完全ワイヤレス「Ear (note)」を発表",
-          "source_url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
-        },
-        {
-          "title": "【ガジェット】Googleとサムスン、Geminiを標準搭載したスマートグラス「Intelligent Eyewear」を米国で発売",
-          "source_url": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/"
-        },
-        {
-          "title": "【ガジェット】Keychron、スペースキーにトラックボールを埋め込んだ変わり種メカニカルキーボードを発表",
-          "source_url": "https://www.gizmodo.jp/article/keychron-c3-pro-trackball-impression/"
-        },
-        {
-          "title": "【続報】富士フイルム、白色画素AFセンサー搭載の新型ミラーレス「X-T6」の発売日を12月23日に決定",
-          "source_url": "https://www.gizmodo.jp/article/2612-fujifilm-x-t6-release-date/"
-        },
-        {
-          "title": "ジョンズ・ホプキンス大学、厚さ27ミクロンの超極薄壁を出力できる3Dプリント新工法を開発",
-          "source_url": "https://3dprintingindustry.com/news/johns-hopkins-develops-3d-printing-method-for-27-micron-walls-290187/"
-        },
-        {
-          "title": "日本の鉄道各社、夜間だけで施工可能な世界初の3Dプリント耐震プラットフォームを開発",
-          "source_url": "https://www.tomshardware.com/3d-printing/japanese-rail-company-reveals-3d-printed-earthquake-resistant-railway-platform-modular-design-can-be-built-overnight-made-up-of-just-two-parts"
-        },
-        {
-          "title": "ヒョンデ、水素電気自動車で1,467kmを無充填走破し世界記録を樹立",
-          "source_url": "https://electrek.co/2026/12/09/hyundais-hydrogen-ev-drove-912-miles-straight-beating-toyotas-world-record/"
-        },
-        {
-          "title": "月間2.3億DLのPython定番ライブラリ「orjson」に未修正の任意コード実行脆弱性が発覚",
-          "source_url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
-        },
-        {
-          "title": "米国の17州以上で失業保険申請システムが一斉ダウン、大規模サイバー攻撃の疑い",
-          "source_url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/"
-        },
-        {
-          "title": "電気通信大学、モーターや電池なしで「カイワレダイコンの成長力」だけで動くロボットを開発",
-          "source_url": "https://www.itmedia.co.jp/news/article/2612/10/2000003908/"
-        }
-      ]
-    },
-    {
       "date": "2026-12-12",
       "stories": [
         {
@@ -960,6 +883,67 @@
         {
           "title": "キーサイトとNVIDIA、6G通信研究向けに自律型AIエージェントを活用する実証実験に成功",
           "source_url": "https://www.engineering.com/keysight-and-nvidia-demonstrate-agentic-ai-for-6g-research/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "stories": [
+        {
+          "title": "【続報】オープンAI、勝手に詩を詠み結婚式を挙げた自律型AIモデル「EIM-1」の事故詳細報告書を公開しテスト再開",
+          "source_url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/"
+        },
+        {
+          "title": "磁石もブラシも一切使わない「完全ワイヤレスEVモーター」を米国立研究所とボグワーナーが開発",
+          "source_url": "https://newatlas.com/automotive/oak-ridge-borgwarner-magnet-free-motor/"
+        },
+        {
+          "title": "マイクロソフト、AIエージェントによるサイバー攻撃のリアルタイム会話ログを分析公開",
+          "source_url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/"
+        },
+        {
+          "title": "デジタル庁の「マイナポータル」で不正アクセス、約30万人分の個人情報が漏えいした可能性",
+          "source_url": "https://www.itmedia.co.jp/news/article/2612/25/2000004415/"
+        },
+        {
+          "title": "仮想通貨取引所コインベースで預入処理バグを突く攻撃が発生、社内資産が外部へ流出",
+          "source_url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+        },
+        {
+          "title": "【続報】グーグル、データセンターのサプライチェーン基盤にAnthropic提唱の標準規格「MCP」を採用",
+          "source_url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/"
+        },
+        {
+          "title": "103歳男性の航空券発券で西暦2桁のシステムバグが発生し「3歳児」と誤認される事態が発生",
+          "source_url": "https://www.gizmodo.jp/article/103-year-old-man-keeps-getting-mistaken-for-a-toddler-by-computers/"
+        },
+        {
+          "title": "AI PCの「40TOPS」表記は無意味？実効性能を決定づける「メモリ帯域幅」の重要性",
+          "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/"
+        },
+        {
+          "title": "米中AI覇権争いが「学習データ」供給網へ波及、米国系データ事業者が中国市場から完全撤退へ",
+          "source_url": ""
+        },
+        {
+          "title": "【ガジェット】市販のDVD・CDと普通のドライブで盤面にレーザー画像を直接焼き込めるツール「Disc Image Studio」が登場",
+          "source_url": "https://gigazine.net/news/20261225-disc-image-studio/"
+        },
+        {
+          "title": "【ガジェット】総額270ドルのDIYで500m先のスウォームドローン4機を撃墜するマイクロ波迎撃システムが公開",
+          "source_url": "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters"
+        },
+        {
+          "title": "【ガジェット】RPGの松明をリアル再現、近づくと自動点灯する「ダンジョンライト DL26」が登場",
+          "source_url": "https://kaden.watch.impress.co.jp/docs/news/2167721.html"
+        },
+        {
+          "title": "わずか39個の原子で構成された「世界最小のクリスマスツリー」を量子顕微鏡で造形",
+          "source_url": "https://newatlas.com/physics/worlds-smallest-christmas-tree-quantum-fairy-lights/"
+        },
+        {
+          "title": "電気を使わず自発光する「発光木材」が開発、建築・インテリアの省エネ空間創出に期待",
+          "source_url": "https://newatlas.com/biology/scientists-create-wood-emits-own-light/"
         }
       ]
     }
