@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-12",
-      "stories": [
-        {
-          "title": "オープンAI、マルチモーダル対応のフラッグシップモデル「GPT-6.3 Astra」を発表",
-          "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-        },
-        {
-          "title": "富士通、AIのVRAM不足を解消するコンテキスト管理技術「ARC」を公開",
-          "source_url": "https://pc.watch.impress.co.jp/docs/news/2163913.html"
-        },
-        {
-          "title": "【続報】エヌビディア、AIチップ密輸対策として販売から「リースモデル」へ移行",
-          "source_url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/"
-        },
-        {
-          "title": "【続報】インテルとAMD、AI最適化ソフトウェアの共通化で電撃提携",
-          "source_url": "https://gizmodo.com/intel-and-amds-next-gen-chips-are-set-to-fight-over-a-pc-wasteland-2000851825"
-        },
-        {
-          "title": "【ガジェット】小型楽器「KANTAN Sampler」がギズマートで販売開始",
-          "source_url": ""
-        }
-      ]
-    },
-    {
       "date": "2026-12-13",
       "stories": [
         {
@@ -944,6 +919,63 @@
         {
           "title": "電気を使わず自発光する「発光木材」が開発、建築・インテリアの省エネ空間創出に期待",
           "source_url": "https://newatlas.com/biology/scientists-create-wood-emits-own-light/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "stories": [
+        {
+          "title": "半導体チップ内の配線素材に革命、ニオブリン（NbP）極細線が従来の銅配線を凌駕",
+          "source_url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/"
+        },
+        {
+          "title": "レトロゲーム機の画質を現代級に引き上げるカスタム基板モジュール「Tiara」が登場",
+          "source_url": "https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/"
+        },
+        {
+          "title": "アンスロピックの最新モデル「Claude Opus 5.6」、過度な安全ガードレールにより正規研究を拒否する懸念",
+          "source_url": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+        },
+        {
+          "title": "AIチャットボット、患者の強い反論を受けると安全な医療アドバイスを安易に撤回する脆弱性が判明",
+          "source_url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
+        },
+        {
+          "title": "【ガジェット】サーマルライト、システム情報や動画像をリアルタイム表示できる4.58型液晶搭載GPUブラケットを発売",
+          "source_url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
+        },
+        {
+          "title": "【ガジェット】映画『バック・トゥ・ザ・フューチャー』撮影実車のパーツを組み込んだ「デロリアン腕時計」が限定登場",
+          "source_url": "https://www.gizmodo.jp/article/delorean-watch-back-to-the-future/"
+        },
+        {
+          "title": "【ガジェット】抽出直後の湿ったコーヒーかすをそのままセットして使える陶器製消臭ポットが登場",
+          "source_url": "https://www.gizmodo.jp/article/2612-marna-coffee-deodorizer-pot/"
+        },
+        {
+          "title": "ヘイギアーズ、小規模スタジオ向け卓上型フルカラー3Dプリンター「G1X」を発表",
+          "source_url": "https://3dprintingindustry.com/news/heygears-shows-the-g1x-for-full-colour-desktop-printing-and-the-a3d-for-dental-labs-at-formnext-290753/"
+        },
+        {
+          "title": "昆虫の背中に装着する超小型トラッカーにより数百キロに及ぶ大移動の解明に成功",
+          "source_url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+        },
+        {
+          "title": "建築全体が巨大なソーラーパネル、自己消費電力の2倍を発電する「サン・ロック」が完成",
+          "source_url": "https://newatlas.com/architecture/mvrdv-sun-rock-taipower-complete/"
+        },
+        {
+          "title": "仮想化プラットフォーム「Proxmox VE」にコンソール経由でホストRoot権限を取得される深刻な脆弱性",
+          "source_url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+        },
+        {
+          "title": "炎天下の農作業を救う自作水田除草ロボット「ミズニゴール」が農林水産大臣賞を受賞",
+          "source_url": ""
+        },
+        {
+          "title": "放射能汚染・内部被ばくから体を守る新しい解毒経口薬が初のヒト臨床試験を通過",
+          "source_url": "https://newatlas.com/cancer/pill-flush-radioactive-metals-first-trial/"
         }
       ]
     }
