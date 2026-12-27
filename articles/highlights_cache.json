@@ -1,91 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-13",
-      "stories": [
-        {
-          "title": "【続報】セールスフォースとオープンAIが電撃提携、「ChatGPTforce」発表―AI Dotsとの会話で商談を自動処理",
-          "source_url": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html"
-        },
-        {
-          "title": "【続報】グーグル、「Gemini Live」のUIを刷新し音声会話中のリアルタイムテキスト入出力に対応",
-          "source_url": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/"
-        },
-        {
-          "title": "脆弱性NemesIISを突く攻撃者がAIフレームワーク「ARTEX」で秘密鍵を自律探索、実被害を確認",
-          "source_url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
-        },
-        {
-          "title": "暗号資産ハードウェアウォレット「Ledger」に脆弱性、Taprootアドレス使用者に秘密鍵漏えいリスク",
-          "source_url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
-        },
-        {
-          "title": "【続報】クロード・コード（Claude Code）v2.1.345/346公開、失敗した自動ワークフローの途中再開に対応",
-          "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
-        },
-        {
-          "title": "オープン半導体「RISC-V」命令セット、国際標準規格「ISO/IEC 26791」として正式承認",
-          "source_url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/"
-        },
-        {
-          "title": "対数演算を活用してAI推論の計算効率と速度を飛躍させる「テンサーダイン」のチップアプローチ",
-          "source_url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more"
-        },
-        {
-          "title": "【ガジェット】Plaud One：スマホ不要でeSIM単体通信、通話・対面会議を自動要約するスマートイヤホン",
-          "source_url": "https://www.gizmodo.jp/article/2612-plaud-one-ai-earphones-review/"
-        },
-        {
-          "title": "【ガジェット】Skylight Buddy：子どもの歯磨きや日課をゲーム化して自立を促す卓上スマートデバイス",
-          "source_url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/"
-        },
-        {
-          "title": "【ガジェット】パナソニック、宇宙船を思わせる近未来流線型デザインの革新的電子レンジ「Zensory」を発表",
-          "source_url": "https://www.androidpolice.com/panasonic-new-microwave-im-obsessed/"
-        },
-        {
-          "title": "【ガジェット】Anker、世界各国の主要3形状プラグ＆リアルタイム出力ディスプレイ内蔵の100W充電器を発売",
-          "source_url": "https://gigazine.net/news/20261212-anker-nano-universal-charger/"
-        },
-        {
-          "title": "海中の現地砂と海水でそのまま施工できる「水中コンクリート3Dプリンティング技術」が登場",
-          "source_url": "https://3dprintingindustry.com/news/underwater-3d-printing-of-concrete-using-local-sand-clay-and-seawater-290171/"
-        },
-        {
-          "title": "金属3DプリンティングのリアルタイムAI欠陥検査を手がけるネクサス・アディティブが460万ドル調達",
-          "source_url": "https://3dprintingindustry.com/news/nexus-additive-raises-4-6m-for-ai-defect-detection-in-metal-3d-printing-290284/"
-        },
-        {
-          "title": "電気を使わず「波の物理干渉」で計算する新概念のメカニカルコンピュータが開発",
-          "source_url": "https://newatlas.com/technology/mechanical-computer-uses-waves-to-perceive/"
-        },
-        {
-          "title": "エレクトロインクス、航空宇宙向けセラミックス基板や半導体実装に使えるスプレー塗布型金導電性インクを発表",
-          "source_url": "https://3dprintingindustry.com/news/electroninks-launches-spray-coatable-gold-ink-for-aerospace-ceramics-290239/"
-        },
-        {
-          "title": "高圧送電線に直接着陸し、電磁界から非接触で自動充電する送電線巡視ドローン技術が開発",
-          "source_url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/"
-        },
-        {
-          "title": "クモの巣の構造を模倣したロボット指先用触覚センサー、検知精度が22%向上",
-          "source_url": "https://newatlas.com/electronics/spiderweb-shapes-better-sensors/"
-        },
-        {
-          "title": "ビタミンB2化合物と腫瘍内細菌がタッグ、がんに対する休眠免疫経路を目覚めさせる新機構を発見",
-          "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235649.htm"
-        },
-        {
-          "title": "【続報】NASAローマン宇宙望遠鏡、銀河衝突の激しい余波と巨大ブラックホールの活動を詳細観測",
-          "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
-        },
-        {
-          "title": "導波管共振器を用いた量子メモリの実証に成功、光量子ネットワーク構築へ前進",
-          "source_url": "https://hackaday.com/2026/12/12/demonstrating-quantum-memory-based-on-a-waveguide-cavity/"
-        }
-      ]
-    },
-    {
       "date": "2026-12-14",
       "stories": [
         {
@@ -976,6 +891,75 @@
         {
           "title": "放射能汚染・内部被ばくから体を守る新しい解毒経口薬が初のヒト臨床試験を通過",
           "source_url": "https://newatlas.com/cancer/pill-flush-radioactive-metals-first-trial/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "stories": [
+        {
+          "title": "グーグル、次世代Geminiモデルに暗号解析の悪用をブロックする専用防壁を配備",
+          "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        },
+        {
+          "title": "履歴書100通に1通の割合で「AI選考をごまかす隠しプロンプト」が混入、米大学が実態調査",
+          "source_url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/"
+        },
+        {
+          "title": "期限切れクレジットカードを蘇らせタッチ決済を突破する「ゾンビカード攻撃」の手法が発覚",
+          "source_url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/"
+        },
+        {
+          "title": "非公開APIを自動リバースエンジニアリングしてMCPサーバーを瞬時に生成する「CLI Printing Press」が登場",
+          "source_url": "https://gigazine.net/news/20261227-cli-printing-press/"
+        },
+        {
+          "title": "SKハイニックス、次世代メモリ「HBM4E」の量産を急増するAI需要に対応し前倒し開始",
+          "source_url": "https://gigazine.net/news/20261227-sk-hynix-begins-mass-production-of-hbm4e/"
+        },
+        {
+          "title": "ディープシークやムーンショットAI、米規制を受けファーウェイ製チップへの全面移行を開始",
+          "source_url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance"
+        },
+        {
+          "title": "エヌビディア単体で世界全体のEUV露光装置能力の6〜9%を占有、2023年の1%から爆発的増加",
+          "source_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+        },
+        {
+          "title": "【ガジェット】初代ゲームボーイで車のエンジンをECUチューニング、自作マイコン基板を組み込んだ猛者が登場",
+          "source_url": "https://www.gizmodo.jp/article/2612-gameboy-car-engine-tuning/"
+        },
+        {
+          "title": "【ガジェット】磁力で4種の操作パネルを自在に合体できるモジュラー式左手入力デバイス「modue」が登場",
+          "source_url": "https://www.gizmodo.jp/article/modular-left-hand-device/"
+        },
+        {
+          "title": "【ガジェット】ラビット、専用AIデバイス「Rabbit R1」をエージェント型「OS3」で大幅刷新し再起を図る",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+        },
+        {
+          "title": "AIデータセンターの発熱危機を救うか、チップ直接冷却を可能にする「マイクロ流体冷却」に熱視線",
+          "source_url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling"
+        },
+        {
+          "title": "人型ロボットが二足歩行から「車輪」へ実用回帰、過酷な産業現場での早期実用化が加速",
+          "source_url": "https://spectrum.ieee.org/wheeled-humanoid-robot"
+        },
+        {
+          "title": "米ジェイコブズ研究所、患者固有の3Dプリント解剖モデルで米FDAの510(k)承認を取得",
+          "source_url": "https://3dprintingindustry.com/news/jacobs-institute-receives-fda-clearance-for-3d-printed-anatomical-models-290683/"
+        },
+        {
+          "title": "キオクシア、宇宙空間の放射線エラーをファームウェアで自動修復する宇宙用SSD技術を開発",
+          "source_url": "https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/"
+        },
+        {
+          "title": "1円玉サイズの超極小ヘリコプター、独自の空気力学構造により自重の4倍以上の積載飛行を達成",
+          "source_url": "https://newatlas.com/technology/aviation-trick-helps-coin-copter-lift/"
+        },
+        {
+          "title": "ジョージア工科大、筋線維の活動を直接捉え衣服をパーソナルトレーナー化する新皮膚センサーを開発",
+          "source_url": "https://newatlas.com/wearables/georgia-tech-eim-wearable-sensor-muscle-fiber/"
         }
       ]
     }
