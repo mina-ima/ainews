@@ -1,83 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-14",
-      "stories": [
-        {
-          "title": "【続報】アンスロピック、AI自己改善（RSI）の加速リスクを警戒し次期モデル学習を延期",
-          "source_url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/"
-        },
-        {
-          "title": "自律型AIエージェントが303機種のモニターから鍵を抽出し「HDCP 2.x」暗号を突破",
-          "source_url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
-        },
-        {
-          "title": "ハッカーがAIエージェントそのものを標的に感染を広げる新キャンペーン「AI Hulud」が確認",
-          "source_url": "https://www.air.security/blog-posts/ai-hulud"
-        },
-        {
-          "title": "テトリスなどの古典ゲームが自律型ハッキングAIの攻撃を妨害できると判明",
-          "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
-        },
-        {
-          "title": "グラフェン超伝導トランジスタのパイロットラインで99.86%の驚異的な歩留まりを達成",
-          "source_url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/"
-        },
-        {
-          "title": "ファーウェイ、4,096ビット広帯域幅のカスタムHBM技術を公開へ―制約回避の新手法",
-          "source_url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits"
-        },
-        {
-          "title": "Googleの画像真偽判定ツール「SynthID Detector」がC2PAメタデータ検証に対応",
-          "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
-        },
-        {
-          "title": "【ガジェット】SGENE、ガラス振動板ダイナミックドライバーを搭載したハイブリッドイヤホン「瑠璃」を公開",
-          "source_url": "https://av.watch.impress.co.jp/docs/news/2164312.html"
-        },
-        {
-          "title": "【ガジェット】AIAIAI、バッテリー内蔵で野外制作にも対応するスタジオモニター「UNIT-4 MKII」発売",
-          "source_url": "https://av.watch.impress.co.jp/docs/news/2164313.html"
-        },
-        {
-          "title": "【ガジェット】Boox、手のひらサイズで極小の電子ペーパー端末「Picco」を発表",
-          "source_url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on"
-        },
-        {
-          "title": "変形するほど自己硬化するチタン合金を金属3Dプリント技術で造形成功",
-          "source_url": "https://gigazine.net/news/20261213-3d-print-titanium-alloy/"
-        },
-        {
-          "title": "早稲田大学、角膜上0.1mmで焦点を合わせる超短焦点メタレンズを開発、スマートコンタクト実現へ",
-          "source_url": "https://www.gizmodo.jp/article/waseda-metalens-contact-display/"
-        },
-        {
-          "title": "【続報】「Claude Code」を活用し、ウクライナの防空シミュレーターを僅か25日で完全開発",
-          "source_url": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually"
-        },
-        {
-          "title": "テキストを生成せず「意思決定」に特化、クラウドフレアが無償AIモデル「Clef 2」を公開",
-          "source_url": "https://pc.watch.impress.co.jp/docs/news/2164299.html"
-        },
-        {
-          "title": "電磁パルス注入（EMFI）によりスマートホーム機器の保護ファームウェアを基板から直接抽出",
-          "source_url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md"
-        },
-        {
-          "title": "独自SSD故障で文鎮化したソニーの超小型PC「VAIO P」を自作基板で救済、オープンソース公開",
-          "source_url": "https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again"
-        },
-        {
-          "title": "音声コマンドのみで30機以上の異種ドローン群を1人のオペレーターが同時自律制御",
-          "source_url": "https://newatlas.com/military/lockheed-martin-drone-swarm-control-voice/"
-        },
-        {
-          "title": "植物に抗がん剤「タキソール」の合成経路を導入、高効率な生合成に成功",
-          "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm"
-        }
-      ]
-    },
-    {
       "date": "2026-12-15",
       "stories": [
         {
@@ -960,6 +883,71 @@
         {
           "title": "ジョージア工科大、筋線維の活動を直接捉え衣服をパーソナルトレーナー化する新皮膚センサーを開発",
           "source_url": "https://newatlas.com/wearables/georgia-tech-eim-wearable-sensor-muscle-fiber/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "stories": [
+        {
+          "title": "アンスロピック（Anthropic）、「クロード・デスクトップ（Claude Desktop）」の隠しシステム監査モジュールを撤回",
+          "source_url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174"
+        },
+        {
+          "title": "FastAPIがモデルコンテキストプロトコル「MCP」を標準サポート、FastMCP統合でAI連携を容易化",
+          "source_url": "https://fastapi.tiangolo.com/tutorial/mcp/"
+        },
+        {
+          "title": "自動車タイヤ由来の化学物質が脳細胞を損傷し認知症リスクを高める可能性を発見",
+          "source_url": "https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/"
+        },
+        {
+          "title": "日本政府、2027年1月より「国会答弁作成支援AI」を本格導入し官僚業務の省力化へ",
+          "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html"
+        },
+        {
+          "title": "消費者の74%が「過剰なAI生成画像を使用するブランド」を回避、Canvaが実態調査",
+          "source_url": "https://gigazine.net/news/20261228-canva-ai-report/"
+        },
+        {
+          "title": "国立情報学研究所（NII）、前世代33B超の性能を持つ8B国産LLM「LLM-jp-4.2」をオープンソース公開",
+          "source_url": "https://pc.watch.impress.co.jp/docs/news/2168552.html"
+        },
+        {
+          "title": "【ガジェット】ディー・ジェイ・アイ（DJI）、ドローン技術を応用し最大8.5cmの段差を越えるロボット掃除機「ROMO P2」を発表",
+          "source_url": "https://www.gizmodo.jp/article/2612-dji-romo-p2-robot-vacuum/"
+        },
+        {
+          "title": "【ガジェット】ファームウェア書き換えで無数の電子楽器に化ける7,000円台の超小型シンセ「FM-1」が登場",
+          "source_url": "https://www.gizmodo.jp/article/2612-m-vave-fm-1-synth-review/"
+        },
+        {
+          "title": "【ガジェット】アヤネオ（AYANEO）、二重タッチパッドとスライド機構を備えた携帯ゲーム機「Pocket Play」を発表",
+          "source_url": "https://9to5google.com/2026/12/28/ayaneo-is-resurrecting-the-xperia-play-with-dual-touchpads-triggers-and-a-sliding-mechanism/"
+        },
+        {
+          "title": "レーザー粉末床溶融結合（LPBF）方式の「オープンソース金属3Dプリンター」開発プロジェクトが登場",
+          "source_url": "https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/"
+        },
+        {
+          "title": "米海軍、艦上での3Dプリント運用により重要部品の調達期間を「数週間から数時間」に短縮",
+          "source_url": "https://www.tomshardware.com/3d-printing/us-navy-highlights-benefits-of-shipboard-3d-printing-for-mission-readiness-onboard-workshops-can-make-critical-parts-in-hours-avoiding-weeks-long-waits-for-traditional-logistics-supply-chains"
+        },
+        {
+          "title": "有人空間でも安全な遠紫外線「Far-UVC」により、屋内の空気感染リスクを大幅削減する技術が注視",
+          "source_url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+        },
+        {
+          "title": "エズロック（ASRock）、PCIeスロット上部にM.2ソケットを配置した次世代マザーボード基板設計を発表",
+          "source_url": "https://www.tomshardware.com/pc-components/motherboards/asrock-shows-off-new-intel-z990-motherboards-other-pc-components-ahead-of-ces-2027-next-gen-boards-520hz-triple-mode-gaming-monitor-3-000w-supply-and-more-teased-before-the-show-opens"
+        },
+        {
+          "title": "モントリオール郊外で試行中のAI制御交通信号がラッシュ時の交通量に対応できず大渋滞を引き起こす",
+          "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program"
+        },
+        {
+          "title": "リチウム不要の「ハライドイオン電池」の性能を向上させる新高分子カソードが開発",
+          "source_url": "https://newatlas.com/energy/new-electrodes-halide-ion-batteries/"
         }
       ]
     }
