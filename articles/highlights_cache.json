@@ -1,87 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-15",
-      "stories": [
-        {
-          "title": "オープンAI（OpenAI）、音声指示でMacを自律・超高速操作する新機能「Skydive」を発表",
-          "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
-        },
-        {
-          "title": "Zotero向け公式MCPサーバーが乗っ取られ、Windows・macOS用マルウェアを配信",
-          "source_url": ""
-        },
-        {
-          "title": "マイクロソフト（Microsoft）Azureで管理コンポーネントの不具合による大規模障害が発生",
-          "source_url": ""
-        },
-        {
-          "title": "MacBook内蔵の加速度センサーからキー入力を精度高く読み取るコンセプトコードが公開",
-          "source_url": "https://github.com/ds-kimi/keytremor"
-        },
-        {
-          "title": "ヨドバシカメラ、外部連携システムへの不正アクセスにより顧客メアド約1,043万件が流出",
-          "source_url": ""
-        },
-        {
-          "title": "TSMC、3D積層SRAMと巨大CoWoSにより2029年までにAIメモリ帯域を830倍へ拡大",
-          "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2"
-        },
-        {
-          "title": "インテル（Intel）の次世代CPU「Nova Lake」、DDR5-8000の標準サポートが判明",
-          "source_url": "https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu"
-        },
-        {
-          "title": "グーグル（Google）、自律的にユーザーへ働きかける新対話機能「Gemini agent」を発表",
-          "source_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
-        },
-        {
-          "title": "アップル（Apple）が「iOS 27.3」を公開も、常時音声解析機能「Siri Recap」などの提供を延期",
-          "source_url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
-        },
-        {
-          "title": "サンコー、耐熱1200度の素材で突然の発火・破裂を防ぐ「モバイルバッテリー用耐火ポーチ」を発売",
-          "source_url": "https://k-tai.watch.impress.co.jp/docs/news/2164614.html"
-        },
-        {
-          "title": "有線ディスプレイをワイヤレス化できる極小アダプター「AAWireless Nano」が登場",
-          "source_url": "https://9to5google.com/2026/12/14/aawireless-nano-android-auto-carplay-review/"
-        },
-        {
-          "title": "画面を排除し、アナログダイヤルと電子ペーパーでAIオーディオ操作を行うレトロ端末「Radio ga ga」",
-          "source_url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/"
-        },
-        {
-          "title": "TOTO、水流を選べる4モード洗浄に対応したコンパクトな「携帯ウォシュレット YEW500」を発表",
-          "source_url": "https://kaden.watch.impress.co.jp/docs/news/2163927.html"
-        },
-        {
-          "title": "イタリアの高校生が約3,500円の部品で「植物の超音波音声」をリアルタイム検知する装置を開発",
-          "source_url": "https://www.gizmodo.jp/article/2612-plantleaf-low-cost-ultrasonic-device-for-plants/"
-        },
-        {
-          "title": "東北大学、撥水網を通過する雨粒の「しぶき」から電力を取り出す新発電手法を発表",
-          "source_url": "https://www.gizmodo.jp/article/rain_droplet_energy_generation/"
-        },
-        {
-          "title": "オープンソースの超極小シリコンチップ上にFSK無線通信回路を実装したプロジェクトが登場",
-          "source_url": "https://zerotoasiccourse.com/fsk-radio/"
-        },
-        {
-          "title": "僅か数分の実演操作でロボットアームが未知の作業を即座に学習する「Live Imitation」手法が開発",
-          "source_url": "https://aneeshers.github.io/live-imitation/"
-        },
-        {
-          "title": "MIT、超音波アレイ上に薬剤チャネルを直接3Dプリントした脳腫瘍治療用インプラントを開発",
-          "source_url": "https://3dprintingindustry.com/news/mit-3d-prints-a-drug-channel-onto-an-ultrasound-array-to-treat-brain-tumors-290256/"
-        },
-        {
-          "title": "製薬企業が医師の「AIクローン」作成に時給500ドルを支払い、市場調査の超高速化に活用",
-          "source_url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
-        }
-      ]
-    },
-    {
       "date": "2026-12-16",
       "stories": [
         {
@@ -948,6 +867,83 @@
         {
           "title": "リチウム不要の「ハライドイオン電池」の性能を向上させる新高分子カソードが開発",
           "source_url": "https://newatlas.com/energy/new-electrodes-halide-ion-batteries/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "stories": [
+        {
+          "title": "グーグル（Google）、次世代AI「Gemini 4」のソースコードがサイバー攻撃で盗難被害に",
+          "source_url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+        },
+        {
+          "title": "仮想化環境「QEMU」に深刻なVMエスケープ脆弱性、ホストの物理再起動が必須に",
+          "source_url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
+        },
+        {
+          "title": "耐量子計算機暗号（PQC）の負荷を低減する65nm再構成可能Keccak暗号化回路が開発",
+          "source_url": "https://arxiv.org/abs/2612.41766"
+        },
+        {
+          "title": "アリババ（Alibaba）ら、AIエージェントに1年間ネットショップを自律経営させる実証実験を公開",
+          "source_url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/"
+        },
+        {
+          "title": "米議会、AIの安全性とリスク検証でマスク氏やアルトマン氏ら大手トップを公聴会へ召喚",
+          "source_url": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/"
+        },
+        {
+          "title": "ソニー（Sony）、PlayStation利用規約を改定しアカウントデータのAI学習利用をオプトアウト不可に設定",
+          "source_url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+        },
+        {
+          "title": "【ガジェット】サムスン（Samsung）、一般向けイヤホン「Galaxy Buds」に米FDA承認の本格的な補聴器機能を提供開始",
+          "source_url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/"
+        },
+        {
+          "title": "【ガジェット】サンワサプライ、12キーに文字やマクロを自在に登録できる青軸「プログラマブルキーボード」を発売",
+          "source_url": "https://gigazine.net/news/20261229-programmable-key-400-skb085/"
+        },
+        {
+          "title": "【ガジェット】ウランジ（Ulanzi）、写真と動画用LEDの両方に対応した5,000円台の超小型ストロボ「F16R」を投入",
+          "source_url": "https://www.gizmodo.jp/article/ulanzi_f16r_mini-strobe_review/"
+        },
+        {
+          "title": "【ガジェット】ウーティング（Wooting）、磁気キースイッチ搭載フルサイズキーボード「100HE」を2027年投入へ",
+          "source_url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard"
+        },
+        {
+          "title": "高出力レーザーを使わず室温造形できる卓上金属3Dプリンター「Mesa 1」が登場",
+          "source_url": "https://newatlas.com/3d-printing/3d-metal-printer-skips-lasers-studio3e8-mesa1-kickstarter/"
+        },
+        {
+          "title": "予測市場ポリマーケット（Polymarket）、米軍キューバ空爆直前の異常取引でインサイダー疑惑が浮上",
+          "source_url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
+        },
+        {
+          "title": "送電線の送電容量を18%向上させる新開発の放熱コーティング技術が登場",
+          "source_url": "https://newatlas.com/energy/power-line-heat-shedding-coating/"
+        },
+        {
+          "title": "複数のAIエージェントを自前環境でチーム連携させられるオープンソース「OpenBot」が登場",
+          "source_url": "https://gigazine.net/news/20261229-openbot/"
+        },
+        {
+          "title": "小鵬汽車（XPeng）、ヒューマノイドロボット事業が数年内にEV本体より高収益になると予測",
+          "source_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+        },
+        {
+          "title": "GPS不要で周囲の風景からミリ単位の自己位置を特定するロボット誘導技術「Meridian」",
+          "source_url": "https://newatlas.com/robotics/meridian-gps-free-navigation-system-robots/"
+        },
+        {
+          "title": "標準治療が効かない薬剤耐性乳がんの「隠れた弱点」が特定される",
+          "source_url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm"
+        },
+        {
+          "title": "TSMC、2027年に向け半導体製造受託価格を最大10％値上げへ",
+          "source_url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/"
         }
       ]
     }
