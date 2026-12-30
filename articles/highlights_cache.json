@@ -1,39 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-16",
-      "stories": [
-        {
-          "title": "Google、「Gemini Live」をAIエージェントに進化させ日本でも無料提供開始",
-          "source_url": ""
-        },
-        {
-          "title": "OpenAI、Macを自律操作する新機能「Skydive」を発表",
-          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
-        },
-        {
-          "title": "シャープ、亀山第2工場をルネサスに売却しパワー半導体生産へ",
-          "source_url": "https://k-tai.watch.impress.co.jp/docs/news/2165011.html"
-        },
-        {
-          "title": "【ガジェット】HUAWEI WATCH D3、血圧測定機能付きスマートウォッチが発売",
-          "source_url": "https://kaden.watch.impress.co.jp/docs/news/2164069.html"
-        },
-        {
-          "title": "【ガジェット】Nothingの「Ear (note)」、会議録音とAI文字起こし機能をケースに搭載",
-          "source_url": ""
-        },
-        {
-          "title": "丸紅情報システムズ、2D図面をAIで3Dモデル化する「theia」を販売開始",
-          "source_url": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news020.html"
-        },
-        {
-          "title": "RISC-V命令セットアーキテクチャがISO/IEC国際標準として承認",
-          "source_url": "https://www.publickey1.jp/blog/26/risc-visoiec.html"
-        }
-      ]
-    },
-    {
       "date": "2026-12-17",
       "stories": [
         {
@@ -944,6 +911,79 @@
         {
           "title": "TSMC、2027年に向け半導体製造受託価格を最大10％値上げへ",
           "source_url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "stories": [
+        {
+          "title": "【続報】グーグル（Google）の「Gemini 4」コード流出事件、米連邦捜査局（FBI）が本格捜査に着手",
+          "source_url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        },
+        {
+          "title": "米議会、外国製オープンウェイトAIの利用時に個人情報登録を義務付ける「TRACE法案」を提出",
+          "source_url": "https://gigazine.net/news/20261230-trace-act-open-ai-models/"
+        },
+        {
+          "title": "スペースX（SpaceX）、アンスロピック（Anthropic）のAIを無断流用して「Grok」を事前学習させた疑惑が浮上",
+          "source_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+        },
+        {
+          "title": "先端半導体パッケージの接合信頼性を脅かす「ブラックパッド現象」、マルチダイ実装での対策が焦点に",
+          "source_url": "https://www.edn.com/is-black-pad-syndrome-sabotaging-your-multi-die-interconnects/"
+        },
+        {
+          "title": "アルツハイマー病の初期誤診を75％是正する画期的な血液検査法が米FDA認可を取得",
+          "source_url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm"
+        },
+        {
+          "title": "音声と筋電位の連動で顔面麻痺のリハビリを支援するスマートグラス「EMOTE」が登場",
+          "source_url": "https://newatlas.com/medical-tech/smart-glasses-facial-paralysis/"
+        },
+        {
+          "title": "【ガジェット】オニキス（ONYX）、スタイラスペン対応で高速スクロールが可能なスマホ型E-Ink端末「BOOX Palma 3」を発表",
+          "source_url": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2168633.html"
+        },
+        {
+          "title": "【ガジェット】ファイナル（final）、80年代のレトロ意匠とわずか約40gの軽さを実現したワイヤレスヘッドホン「PORTA」を発売",
+          "source_url": "https://www.gizmodo.jp/article/2612-final-porta-review/"
+        },
+        {
+          "title": "【ガジェット】タイタナー（Titaner）、財布にすっぽり収まる厚さ数ミリのチタン製超極薄ラチェットドライバーを開発",
+          "source_url": "https://newatlas.com/knives-multitools/titaner-ratchet-card-pocket-screwdriver/"
+        },
+        {
+          "title": "豪エンジニア、3Dプリント製砲弾型ドローンで時速727kmの世界最高速度記録を樹立",
+          "source_url": "https://www.tomshardware.com/tech-industry/drones/australian-engineer-takes-451-mph-drone-speed-world-record-with-3d-printed-bullet-shaped-quadcopter-acclaimed-drone-pilot-teamed-up-with-bambu-lab-to-secure-the-printers-and-funding-needed-to-realize-his-winning-design"
+        },
+        {
+          "title": "自律型ハッキングAIを無限迷路に閉じ込めて無力化するハニーポット「Trapman」が登場",
+          "source_url": "https://github.com/colombo-77/trapman"
+        },
+        {
+          "title": "ローカル環境で「NotebookLM」風の自前ノート基盤を作れるOSSツール「Open Notebook」が公開",
+          "source_url": "https://gigazine.net/news/20261230-open-notebook/"
+        },
+        {
+          "title": "東大発ベンチャーのハイランダーズ（Highlanders）、国産人型ロボット「N」のブラウザ試乗デモを公開",
+          "source_url": "https://www.gizmodo.jp/article/2612-highlanders-humanoid-browser-demo/"
+        },
+        {
+          "title": "シンガポール当局、240億円規模のNVIDIA製AIチップ密輸事件でメガスピード（Megaspeed）社を刑事訴追",
+          "source_url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "スペースX（SpaceX）、地球と月面を結ぶ605基の衛星網「LunarLink」を米FCCへ申請",
+          "source_url": "https://newatlas.com/space-systems/spacex-lunarlink-605-satellite-system-fcc-application/"
+        },
+        {
+          "title": "韓国全北大学、撥水・親水を1つの部品に共存させた3Dプリント霧コレクターで捕水量を7倍に向上",
+          "source_url": "https://3dprintingindustry.com/news/3d-printed-fog-harvesters-collect-seven-times-more-water-than-flat-design-290800/"
+        },
+        {
+          "title": "富士通（Fujitsu）、国内の量子コンピューティング基盤構築に約2,800億円を投資へ",
+          "source_url": "https://asia.nikkei.com/business/technology/fujitsu-plans-1.8bn-quantum-computing-build-up-in-japan"
         }
       ]
     }
