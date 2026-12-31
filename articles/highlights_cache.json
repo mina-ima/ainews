@@ -1,83 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-17",
-      "stories": [
-        {
-          "title": "【続報】グーグル、自然な双方向会話に対応した「Gemini Live 1」および「Gemini Live Duplex 1」を正式発表",
-          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-        },
-        {
-          "title": "ディープシーク（DeepSeek）、64GBメモリで動作する1bit量子化モデル「DeepSeek-V4.1-Flash」をオープンソース公開",
-          "source_url": "https://pc.watch.impress.co.jp/docs/news/2165435.html"
-        },
-        {
-          "title": "アンスロピック（Anthropic）提唱の標準規格「MCP」、GitHub Copilotアプリ内で双方向アプリ機能が利用可能に",
-          "source_url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/"
-        },
-        {
-          "title": "マイクロン、アップル（Apple）への米国産メモリ供給提携を拡大し2028年より出荷へ",
-          "source_url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
-        },
-        {
-          "title": "米国4州の司法長官、オープンAI（OpenAI）やグーグル（Google）ら大手AI企業に対し危険な先端モデル開発停止を求める訴訟を提起",
-          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
-        },
-        {
-          "title": "インスタ360（Insta360）、手のひらサイズの6色E-Ink搭載デジタルフォトカード「Toast」を発売",
-          "source_url": "https://www.dpreview.com/news/insta360-announces-toast-a-take-anywhere-e-ink-photo-frame/"
-        },
-        {
-          "title": "ゲオ、ニンテンドースイッチ（Nintendo Switch）を縦画面アーケード筐体化する「レトロアーケードドック2」を発売",
-          "source_url": "https://www.gizmodo.jp/article/geo_retro-arcade-dock-2_vertical/"
-        },
-        {
-          "title": "【続報】メタ（Meta）、スマートグラス向けに新AIエージェント「Muse」のベータ提供を米国内で開始",
-          "source_url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
-        },
-        {
-          "title": "キャンプ・スナップ（Camp Snap）、8ミリ風デザインの超小型レトロデジタルビデオカメラ「CS-8 Mini」を発表",
-          "source_url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/"
-        },
-        {
-          "title": "3Dプリンターで造形した「煙突」構造により、電子機器の自然空冷効率を大幅向上",
-          "source_url": "https://3dprintingindustry.com/news/3d-printed-chimney-could-improve-passive-cooling-for-led-heat-sinks-290310/"
-        },
-        {
-          "title": "データセンターの廃熱を温水プール暖房に再利用、年間1700万円の光熱費削減に成功",
-          "source_url": "https://www.gizmodo.jp/article/datacenter_waste_heat_swimming-pool/"
-        },
-        {
-          "title": "米警察、トラック輸送中に強奪された2億ドル相当のエヌビディア（NVIDIA）製AIチップを押収",
-          "source_url": "https://www.scmp.com/news/world/united-states-canada/article/3378383/us-police-chase-uncovers-us200-million-worth-stolen-nvidia-chips"
-        },
-        {
-          "title": "リナックス（Linux）カーネルに特権昇格の深刻な脆弱性「Dirty Wrap」が発覚",
-          "source_url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
-        },
-        {
-          "title": "高速プリント基板（PCB）設計における差動信号配線と電磁干渉（EMI）対策の実用ガイドが公開",
-          "source_url": "https://www.eetimes.com/differential-pair-routing-for-signal-integrity-and-emi-a-practical-field-guide-for-high-speed-pcb-layout/"
-        },
-        {
-          "title": "上空から立木を選択伐採・運搬するチェーンソー搭載の林業用電動ドローンが登場",
-          "source_url": "https://newatlas.com/drones/airforestry-tree-harvesting-drones/"
-        },
-        {
-          "title": "近畿大学、身近なアミノ酸「アルギニン」の経口摂取がアルツハイマー病の病理悪化を著しく抑えることを解明",
-          "source_url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm"
-        },
-        {
-          "title": "欧州宇宙機関（ESA）、NASAへの依存を脱却し独自の有人宇宙飛行計画を本格始動",
-          "source_url": "https://www.nature.com/articles/d41586-026-04137-1"
-        },
-        {
-          "title": "自動車のタイヤ摩耗粉末が遠離地の氷河に到達し氷雪の反射率を低下させていることが解明",
-          "source_url": "https://www.nature.com/articles/d41586-026-04076-x"
-        }
-      ]
-    },
-    {
       "date": "2026-12-18",
       "stories": [
         {
@@ -984,6 +907,83 @@
         {
           "title": "富士通（Fujitsu）、国内の量子コンピューティング基盤構築に約2,800億円を投資へ",
           "source_url": "https://asia.nikkei.com/business/technology/fujitsu-plans-1.8bn-quantum-computing-build-up-in-japan"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "stories": [
+        {
+          "title": "【続報】グーグル「Gemini Live」、会話中にAndroidアプリを自律操作可能へ進化",
+          "source_url": "https://www.androidpolice.com/gemini-live-android-app-control/"
+        },
+        {
+          "title": "【続報】米政府機関連合、AI解析による公開鍵暗号の脆弱性を正式確認 PQC移行を強く勧告",
+          "source_url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027"
+        },
+        {
+          "title": "グーグル、Android 12以降の通信スタックに耐量子暗号（PQC）TLSを標準導入",
+          "source_url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
+        },
+        {
+          "title": "【続報】アンスロピック（Anthropic）、グーグルのGemini 4と同様の標的型サイバー攻撃を検知・阻止していたことが判明",
+          "source_url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+        },
+        {
+          "title": "ドイツ・ルール大学ボーフム、主要103サイトのパスキー実装を調査 安全基準を満たしたサイトは「ゼロ」と判明",
+          "source_url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/"
+        },
+        {
+          "title": "サムスン・imec・ASML、High-NA EUVを用いた「曲線状配線」で半導体周波数を2.5％向上",
+          "source_url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process"
+        },
+        {
+          "title": "米テキサスA&M大学、単一部品で段階的に形状変化するニチノール（形状記憶合金）の3Dプリントに世界初成功",
+          "source_url": "https://3dprintingindustry.com/news/texas-am-turns-nickel-loss-into-a-tool-for-3d-printing-nitinol-290779/"
+        },
+        {
+          "title": "【ガジェット】5つの物理ボタンと音声でAIにタスクを直感指示できるデスクトップ端末「SecondBrain VoicePad」登場",
+          "source_url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/"
+        },
+        {
+          "title": "【ガジェット】スイッチボット（SwitchBot）、AI生成アートを美麗に飾れる新世代カラー電子ペーパー額縁「AI Art Frame 2」を発表",
+          "source_url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on"
+        },
+        {
+          "title": "【ガジェット】会話を逃さず記録してAI解析に回せる指輪型超小型ボイスレコーダー「ペブル・インデックス（Pebble Index 01）」",
+          "source_url": "https://www.gizmodo.jp/article/2612-pebble-index-review/"
+        },
+        {
+          "title": "米海軍、最新鋭空母の冷却配管部品をわずか48時間で金属3Dプリント製造し緊急修理",
+          "source_url": "https://3dprintingindustry.com/news/u-s-navy-3d-prints-copper-nickel-fittings-within-48-hours-for-uss-gerald-r-ford-repair-290787/"
+        },
+        {
+          "title": "ドイツ連邦材料試験研究所、粉末床3Dプリントでコンクリート使用量を25％削減した建築構造物を実証",
+          "source_url": "https://3dprintingindustry.com/news/german-researchers-cut-concrete-use-by-more-than-25-with-powder-bed-3d-printing-290776/"
+        },
+        {
+          "title": "【ガジェット】ChromiumにもGeckoにも依存しない完全独自エンジンの新世代Webブラウザ「レディバード（Ladybird）」、Windows向けアルファ版が公開",
+          "source_url": "https://gigazine.net/news/20261231-ladybird-windows/"
+        },
+        {
+          "title": "米国、精製銅の輸入に15％の追加関税を発動へ AIデータセンターや基板・電子部品産業への打撃懸念",
+          "source_url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports"
+        },
+        {
+          "title": "JDドットコム（JD.com）、ロボットを遠隔操作・自律運用する技術者「10万人」の育成計画を発表",
+          "source_url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/"
+        },
+        {
+          "title": "チューリッヒ工科大学、地中を自律掘削しながら地盤力学をリアルタイム測定するプローブロボットを開発",
+          "source_url": "https://www.gizmodo.jp/article/dune-autonomous-soil-probing-robot/"
+        },
+        {
+          "title": "生体模倣チップ「オン・ア・チップ」技術により、希少腎臓がんが血管を確保する隠れたメカニズムを解明",
+          "source_url": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm"
+        },
+        {
+          "title": "廃棄されるイチゴの葉から抽出した高濃度ポリフェノール、パーキンソン病の神経細胞損傷を抑制と判明",
+          "source_url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm"
         }
       ]
     }
