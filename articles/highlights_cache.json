@@ -1,63 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-12-18",
-      "stories": [
-        {
-          "title": "ブロードコムと凸版印刷の合弁会社、2027年にAIチップ向け「ガラス基板」試作ラインを稼働へ",
-          "source_url": "https://www.tomshardware.com/tech-industry/manufacturing/broadcom-is-reportedly-adding-a-glass-substrate-pilot-line-to-its-ai-chip-supply-chain-toppan-joint-venture-plans-a-15-000-sheet-a-month-line-in-singapore-for-2027"
-        },
-        {
-          "title": "【続報】米政府、密輸されたNVIDIA製AIチップを遠隔で機能停止させる技術の義務化を検討",
-          "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
-        },
-        {
-          "title": "ChatGPT内で使える「PayPayプラグイン」が登場、会話に合わせてクーポンを即座に提案",
-          "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/"
-        },
-        {
-          "title": "ミストラルAI、中国製オープンモデルに対抗する超高効率な「Mistral 5 Nano / Flash」を公開",
-          "source_url": "https://mistral.ai/news/mistral-5/"
-        },
-        {
-          "title": "【ガジェット】包むだけで弁当やレトルト食品が温まる、エアロゲル素材採用の「EZ Wrapper 8」",
-          "source_url": "https://kaden.watch.impress.co.jp/docs/news/2165319.html"
-        },
-        {
-          "title": "【ガジェット】アイスランド発、タッチパネルと独自の変形ボタンで直感演奏できる小型シンセ「First Love」",
-          "source_url": "https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on"
-        },
-        {
-          "title": "【ガジェット】エレコム、スマートフォンやPCにワンタッチで接続できるノック式小型USB Type-Cメモリを発売",
-          "source_url": "https://internet.watch.impress.co.jp/docs/news/2165422.html"
-        },
-        {
-          "title": "軍用無人車両向けに3Dプリントされた「空気レスタイヤ」が米Popular Science賞を受賞",
-          "source_url": "https://3dprintingindustry.com/news/3d-printed-airless-tires-win-popular-science-award-290458/"
-        },
-        {
-          "title": "データセンターのサーバー排熱を利用して空気中から蒸留水を作り出す「AirJoule Prime」が登場",
-          "source_url": "https://www.gizmodo.jp/article/2612-datacenter-water-generation-from-server-heat/"
-        },
-        {
-          "title": "1Passwordの自動入力機能に脆弱性、ユーザー名やカード番号の一部が流出する恐れ",
-          "source_url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
-        },
-        {
-          "title": "複数のAIエージェントをGit並列環境で実行・操作できる開発ツール「Orca」がオープンソース公開",
-          "source_url": "https://gigazine.net/news/20261217-orca/"
-        },
-        {
-          "title": "吐き気や低血糖の副作用がない天然ペプチドによる新しい肥満治療法が発見",
-          "source_url": "https://www.nature.com/articles/d41586-026-04072-1"
-        },
-        {
-          "title": "ジョビー、ドバイでのエアタクシー運航計画を発表、空港〜マリーナ間を45分から10分へ短縮",
-          "source_url": "https://newatlas.com/aircraft/joby-electric-air-taxi-dubai-marina-vertiport-flights/"
-        }
-      ]
-    },
-    {
       "date": "2026-12-19",
       "stories": [
         {
@@ -984,6 +927,71 @@
         {
           "title": "廃棄されるイチゴの葉から抽出した高濃度ポリフェノール、パーキンソン病の神経細胞損傷を抑制と判明",
           "source_url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "stories": [
+        {
+          "title": "スペースエックス系AI、フラッグシップモデル「Grok 5」のベータ版を電撃リリース",
+          "source_url": "https://gigazine.net/news/20270101-grok-5-beta/"
+        },
+        {
+          "title": "アンスロピック（Anthropic）、Claudeの対話タイトルや位置データを2.5年間にわたり誤送信していたと公表",
+          "source_url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+        },
+        {
+          "title": "ChatGPTデスクトップ版、学習機能をオフにしてもローカルコードを送信していたことが発覚",
+          "source_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+        },
+        {
+          "title": "タスク自動化サービス「Zapier」で不正アクセス、顧客情報や接続APIキー漏洩の恐れ",
+          "source_url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+        },
+        {
+          "title": "AI通信の要、1.6T光トランシーバー向け「InP基板」と高密度プリント基板が深刻な不足で価格高騰",
+          "source_url": "https://www.electronicsweekly.com/news/business/opto-shortages-driving-1-6t-transceiver-prices-higher-2027-01/"
+        },
+        {
+          "title": "【ガジェット】固形素子 MEMSで風速2倍、ファンレス超薄型冷却ユニット「AirJet Mini G3」が登場",
+          "source_url": "https://www.tomshardware.com/pc-components/cooling/frore-fanless-airjet-mini-g3-doubles-airflow-with-its-revamped-solid-state-mems-design-laptop-cooling-system-consumes-40-percent-less-power-packs-2-000-pa-of-back-pressure-into-a-2-75mm-slab"
+        },
+        {
+          "title": "【ガジェット】エアフライヤー内部にRTX 5050とチキン温め機能を詰め込んだ改造PC「KFC Console」が自作される",
+          "source_url": "https://www.tomshardware.com/desktops/pc-building/modder-builds-real-life-kfc-console-gaming-pc-inside-a-7-5l-air-fryer-rtx-5050-blower-mod-keeps-fried-chicken-at-44-6c-during-30-minutes-of-cyberpunk-2077"
+        },
+        {
+          "title": "【ガジェット】59ドルで買えるポケットサイズのE-Ink電子書籍リーダー「Xteink X4 Classic」が登場",
+          "source_url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/"
+        },
+        {
+          "title": "豪Titomic、ウクライナ軍向けに金属コールドスプレー修復3Dシステム20台を追加供給へ",
+          "source_url": "https://3dprintingindustry.com/news/titomic-to-supply-20-more-cold-spray-systems-for-repairs-in-ukraine-290700/"
+        },
+        {
+          "title": "AI不要、わずか18KBのC言語プログラムで高精度な音声検知を実現するアルゴリズムが公開",
+          "source_url": "https://arxiv.org/abs/2612.49265"
+        },
+        {
+          "title": "ノースウェスタン大学、センサー機能を内蔵した「人工筋肉」を1工程で3Dプリント造形する工法を開発",
+          "source_url": "https://3dprintingindustry.com/news/northwestern-engineers-3d-print-self-sensing-artificial-muscles-in-one-step-290758/"
+        },
+        {
+          "title": "イカの複雑な神経回路の形成プロセスを解明、従来の生物学ルールを覆す進化経路が判明",
+          "source_url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/"
+        },
+        {
+          "title": "ドイツ・マックス・プランク研究所、光で計算する「光AIチップ」の専門研究センターを設立",
+          "source_url": "https://mpl.mpg.de/news/article/new-center-for-light-based-artificial-intelligence"
+        },
+        {
+          "title": "宇宙再突入時の金属汚染を防ぐ「木製人工衛星」の暴露実験が宇宙ステーションでスタート",
+          "source_url": "https://newatlas.com/space-systems/wood-based-satellites-iss/"
+        },
+        {
+          "title": "廃棄カーペット繊維を混入しコンクリート強度を飛躍的に高める再生素材工法が登場",
+          "source_url": "https://newatlas.com/materials/old-carpet-fibers-stronger-concrete/"
         }
       ]
     }

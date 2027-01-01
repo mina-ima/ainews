@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "date": "2027-01-02",
+      "title": "AI・テクノロジーニュース 2027-01-02",
+      "article_count": 15,
+      "audio_url": "https://github.com/mina-ima/ainews/releases/download/news-2027-01-02/2027-01-02.mp3",
+      "audio_size_mb": 3.4,
+      "audio_credit": "VOICEVOX:四国めたん"
+    },
+    {
       "date": "2027-01-01",
       "title": "AI・テクノロジーニュース 2027-01-01",
       "article_count": 18,
